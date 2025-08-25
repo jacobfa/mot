@@ -1,0 +1,218 @@
+\section{Method}
+\label{sec:arch}
+
+\subsection{Overview}
+
+The Mixture of Thoughts (MoT) framework enables multiple pre-trained language models to collaboratively solve complex reasoning tasks without modifying their core parameters. At its heart, MoT orchestrates a collection of diverse expert models that share intermediate representations during inference, allowing them to leverage each other's strengths while maintaining computational efficiency.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.8\linewidth]{figs/experts.pdf}
+    \caption{MoT partitions each expert model into $Q$ stacks to enable synchronized knowledge sharing at corresponding depths. Despite differences in total layers, all experts interact at aligned checkpoints throughout their forward passes.}
+    \label{fig:experts}
+\end{figure}
+
+\subsection{Core Components}
+
+The MoT architecture consists of three main components that work together:
+
+\paragraph{Expert Models.} We maintain a collection of $M$ frozen decoder-only language models $\{\mathcal{E}_1, \ldots, \mathcal{E}_M\}$. These experts can be heterogeneous—they may differ in size, architecture, training data, or even tokenization schemes. This diversity is a key strength, as different models excel at different types of reasoning.
+
+\paragraph{Routing Mechanism.} A lightweight neural router dynamically selects which experts should collaborate on a given input. This sparse activation pattern reduces computational costs while ensuring that the most relevant expertise is brought to bear on each problem.
+
+\paragraph{Interaction Layers.} Trainable cross-attention modules enable selected experts to share their intermediate representations at multiple depths. These layers facilitate the actual "mixture of thoughts" that gives our framework its name.
+
+\subsection{Processing Pipeline}
+
+Given an input prompt $\mathbf{x}$, MoT processes it through three distinct phases:
+
+\begin{enumerate}
+    \item \textbf{Expert Selection:} The router analyzes the prompt and activates the $K$ most relevant experts
+    \item \textbf{Collaborative Processing:} Selected experts process the input in parallel, exchanging information at predetermined interaction points
+    \item \textbf{Output Generation:} A designated primary expert produces the final response, informed by insights from all active experts
+\end{enumerate}
+
+\subsection{Stack-Based Architecture}
+\label{sec:stacks}
+
+A key challenge in enabling cross-model collaboration is that different experts may have vastly different depths (number of layers). To address this, we introduce a \emph{stack-based} synchronization mechanism.
+
+We partition each expert $\mathcal{E}_m$ into $Q$ equal segments called stacks:
+\[
+\mathcal{E}_m = \{S^1_m, S^2_m, \ldots, S^Q_m\}
+\]
+
+Each stack $S^q_m$ contains approximately $L_m/Q$ consecutive transformer layers, where $L_m$ is the total depth of expert $m$. This partitioning ensures that all experts, regardless of their individual depths, have the same number of interaction points. For instance, a 12-layer model and a 24-layer model would both be divided into $Q$ stacks, with the former having 3-layer stacks and the latter having 6-layer stacks (assuming $Q=4$).
+
+This design allows experts to share information at semantically meaningful checkpoints—early stacks capture lower-level features while later stacks represent more abstract reasoning.
+
+\subsection{Global Expert Routing}
+\label{sec:global-routing}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.7\linewidth]{figs/global.pdf}
+    \caption{The global router scores all experts based on the input prompt and selects the top-$K$ for activation. The highest-scoring expert becomes the primary decoder responsible for output generation.}
+    \label{fig:global}
+\end{figure}
+
+The router's role is to identify which experts are most likely to contribute meaningfully to solving the given task. This selection happens once per input and remains fixed throughout processing.
+
+\paragraph{Prompt Encoding.} We first encode the input prompt into a fixed-dimensional representation:
+\[
+  \mathbf z = \PromptEncoder(\mathbf x)
+              \vphantom{\Big|}_{\mathbf x \in \mathbb R^d}
+\]
+
+This encoder can be any pre-trained sentence embedding model or even simple mean-pooling over token embeddings.
+
+\paragraph{Expert Scoring.} A trainable MLP router $r_\theta$ assigns a relevance score to each expert:
+\[
+\mathbf{s} = r_\theta(\mathbf{z}) \in \mathbb{R}^M
+\]
+
+The router learns to recognize patterns in prompts that correlate with expert strengths. For example, it might learn that certain experts excel at mathematical reasoning while others are better at creative writing.
+
+\paragraph{Selection and Designation.} We select the top-$K$ experts based on their scores:
+\[
+\mathcal{I}_{\text{active}} = \text{TopK}(\mathbf{s}, K)
+\]
+
+Among these, the highest-scoring expert is designated as the \emph{primary expert} $m^*$:
+\[
+m^* = \arg\max_{m \in \mathcal{I}_{\text{active}}} s_m
+\]
+
+The primary expert has a special role: it alone generates the final output tokens, while all active experts contribute to the reasoning process through interaction layers.
+
+\subsection{Inter-Expert Communication}
+\label{sec:interaction}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\linewidth]{figs/interact.pdf}
+    \caption{Interaction layers enable knowledge sharing between experts. All active experts project their hidden states to a shared representation space. The primary expert then uses cross-attention to integrate insights from all contributors.}
+    \label{fig:interaction}
+\end{figure}
+
+The key innovation in MoT is how experts communicate during processing. After each stack, we insert an interaction layer that allows experts to share their intermediate "thoughts."
+
+\paragraph{Thought Projection.} After expert $m$ processes input through stack $l$, it has hidden states $\mathbf{h}^l_m \in \mathbb{R}^{N \times d_m}$. Each expert projects these states into a shared representation space:
+\[
+\mathbf{z}^l_m = \text{Project}_m^l(\mathbf{h}^l_m) \in \mathbb{R}^{N \times d_{\text{shared}}}
+\]
+
+This projection handles the fact that different experts may have different hidden dimensions $d_m$.
+
+\paragraph{Selective Integration.} The primary expert $m^*$ integrates thoughts from all active experts using multi-head cross-attention:
+
+\begin{enumerate}
+    \item It uses its own projected states as queries: $\mathbf{Q} = \mathbf{z}^l_{m^*}$
+    \item It attends to all experts' thoughts as keys and values: $\mathbf{K}, \mathbf{V} = \text{Concat}(\{\mathbf{z}^l_m\}_{m \in \mathcal{I}_{\text{active}}})$
+    \item The attention output is computed as: $\mathbf{O} = \text{Attention}(\mathbf{Q}, \mathbf{K}, \mathbf{V})$
+\end{enumerate}
+
+\paragraph{Residual Connection.} The attended information is projected back to the primary expert's hidden dimension and added residually:
+\[
+\mathbf{h}^l_{m^*} \leftarrow \mathbf{h}^l_{m^*} + \text{Project}_{m^*}^{\text{back}}(\mathbf{O})
+\]
+
+\paragraph{Computational Efficiency.} Crucially, only the primary expert performs attention computation. Other experts simply maintain their states through residual projections:
+\[
+\mathbf{h}^l_m \leftarrow \mathbf{h}^l_m + \text{ResidualPath}(\mathbf{z}^l_m) \quad \text{for } m \neq m^*
+\]
+
+This asymmetric design significantly reduces computational overhead while still allowing all experts to contribute their insights.
+
+
+\section{Training Strategy}
+\label{app:training}
+
+The MoT framework employs a multi-objective training strategy that optimizes both generation quality and efficient expert collaboration. During training, each input prompt undergoes the complete MoT pipeline: routing, parallel processing with inter-expert communication, and output generation by the primary expert.
+
+\paragraph{Trainable Parameters.}
+Unless stated otherwise, expert backbones are \emph{frozen}.
+We train the router $r_\theta$, per-expert/per-stack projection matrices $\{W_m^{(q)}\}$, interaction parameters $\{W_Q,W_K,W_V,W_O\}$, and (optionally) lightweight per-expert readout heads $\{\phi_m\}$ used by auxiliary objectives.
+
+\paragraph{Primary Loss Function.}
+Given an input sequence $\mathbf{x}=(x_1,\ldots,x_T)$ and target sequence $\mathbf{y}=(y_1,\ldots,y_T)$, the primary expert $m^*$ produces a distribution over next tokens at each position.
+We minimize the negative log-likelihood
+\[
+\mathcal{L}_{\mathrm{LM}}=-\sum_{t=1}^{T}\log p_{m^*}\!\left(y_t \mid \mathbf{x}, y_{<t}\right),
+\]
+where $p_{m^*}$ denotes the primary expert's predictive distribution.
+
+\paragraph{Router Regularization.}
+To prevent the router from always selecting the same experts and to encourage diverse collaboration, we add an entropy term computed on the \emph{pre-selection} scores:
+\[
+\mathcal{L}_{\mathrm{entropy}}=-\mathbb{E}_{\mathbf{x}}\!\left[\mathcal{H}\!\left(\mathrm{softmax}\!\left(\tfrac{\mathbf{s}}{\tau}\right)\right)\right],
+\]
+where $\mathbf{s}=r_\theta(\mathbf{z}) \in \mathbb{R}^M$ are router scores, $\tau>0$ is a temperature, and $\mathcal{H}$ denotes entropy. Minimizing $\mathcal{L}_{\mathrm{entropy}}$ increases entropy and promotes exploration. In practice we employ a straight-through relaxation (hard Top-$K$ in the forward pass; a differentiable SoftTopK/Gumbel-TopK relaxation in the backward pass).
+
+\paragraph{Load Balancing Loss.}
+To avoid over-reliance on particular experts, we penalize imbalance in activation frequencies within a batch of size $B$.
+Let
+\[
+f_m=\frac{1}{B}\sum_{i=1}^{B}\mathbf{1}\!\left[m\in\mathcal{I}^{(i)}_{\mathrm{active}}\right],\qquad
+\mathrm{CV}(\mathbf{f})=\frac{\mathrm{std}(\mathbf{f})}{\mathrm{mean}(\mathbf{f})},
+\]
+and set
+\[
+\mathcal{L}_{\mathrm{balance}}=\mathrm{CV}(\mathbf{f})^2 ,
+\]
+where $\mathbf{f}=(f_1,\ldots,f_M)\in\mathbb{R}^M$. This encourages more uniform expert utilization.
+
+\paragraph{Consistency Regularization.}
+Since different active sets can produce different outputs for the same input, we encourage stability across routing choices. We sample two (relaxed) active sets $k_1,k_2 \sim p_\tau(\mathcal{I}_{\mathrm{active}}\,;\,\mathbf{s})$ induced by the SoftTopK/Gumbel-TopK distribution and minimize the token-wise KL divergence:
+\[
+\mathcal{L}_{\mathrm{consistency}}
+=\frac{1}{T}\sum_{t=1}^{T}\mathrm{KL}\!\left(p^{(k_1)}(\cdot \mid \mathbf{x},y_{<t})\,\big\|\, p^{(k_2)}(\cdot \mid \mathbf{x},y_{<t})\right).
+\]
+
+\paragraph{Auxiliary Expert Loss (optional).}
+Although only the primary expert generates the final output, we can leverage other active experts to provide auxiliary supervision without unfreezing their backbones. With lightweight readouts $\{\phi_m\}$,
+\[
+\mathcal{L}_{\mathrm{aux}}
+=\sum_{m\in\mathcal{I}_{\mathrm{active}}\setminus\{m^*\}}
+\alpha_m\!\left(-\sum_{t=1}^{T}\log p_{\phi_m}\!\left(y_t \mid \mathbf{x},y_{<t}\right)\right),
+\]
+where $\alpha_m\ge 0$ are learnable or fixed weights and $p_{\phi_m}$ are logits from $\phi_m$ applied to expert $m$'s hidden states.
+Alternatively, one may use a distillation variant $\sum_m \alpha_m\,\mathrm{KL}\!\left(p_{m^*}\,\|\,p_{\phi_m}\right)$.
+
+\paragraph{Combined Objective.}
+The final objective is
+\[
+\mathcal{L}_{\mathrm{total}}
+=\mathcal{L}_{\mathrm{LM}}
++\lambda_1\mathcal{L}_{\mathrm{entropy}}
++\lambda_2\mathcal{L}_{\mathrm{balance}}
++\lambda_3\mathcal{L}_{\mathrm{consistency}}
++\lambda_4\mathcal{L}_{\mathrm{aux}},
+\]
+with $\lambda_i\ge 0$.
+
+\paragraph{Optimization Details.}
+We train with a straight-through estimator for Top-$K$ routing (hard selection in forward; soft relaxation in backward), gradient clipping, and warmup schedules.
+Randomly initialized components (router, projections, interaction layers, and readouts) use higher learning rates than any modules initialized from pretrained weights.
+Unless explicitly stated, expert backbones remain frozen.
+
+\section{Inference Procedure}
+\label{app:inference}
+
+During inference, MoT follows a streamlined process:
+\begin{enumerate}
+    \item \textbf{Route.} Encode the input prompt, score experts, and select $K$ active experts (the top-scoring expert becomes the primary).
+    \item \textbf{Process.} All active experts process the input in parallel, sharing representations at each stack boundary; only the primary performs cross-attention aggregation.
+    \item \textbf{Generate.} The primary expert produces output tokens autoregressively, with its hidden states enriched by aggregated contributions.
+\end{enumerate}
+For autoregressive generation, the routing decision is computed once at the beginning and remains fixed for all generated tokens, improving stability and efficiency.
+
+\paragraph{Complexity.}
+Let $L_{\mathrm{avg}}$ be the average depth of the $K$ active experts.
+Ignoring communication, backbone computation scales as $O(K\,L_{\mathrm{avg}})$ compared to $O(M\,L_{\mathrm{avg}})$ for a naive ensemble; with $K \ll M$ this yields substantial savings.
+Inter-expert communication adds cross-attention overhead at $Q$ interaction points:
+\[
+O\!\left(Q \cdot T_{m^*}\cdot \sum_{m\in\mathcal{I}_{\mathrm{active}}} T_m \cdot d_s\right)
+\]
+per forward step (with primary length $T_{m^*}$, expert lengths $T_m$, and shared dimension $d_s$).
+In practice, this is controllable via token pooling or truncation in the shared space and by choosing modest $Q$.

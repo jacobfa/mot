@@ -1,0 +1,785 @@
+2025-08-14 10:14:13.623537: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:13.623543: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:13.623542: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:13.623542: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:13.623560: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:13.623562: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:13.623557: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:13.623583: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191653.683571 3649968 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191653.683559 3649964 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191653.683572 3649969 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191653.683570 3649966 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191653.683570 3649963 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191653.683565 3649965 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191653.683551 3649967 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191653.683569 3649970 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191653.702155 3649969 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191653.702159 3649967 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191653.702152 3649965 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191653.702164 3649964 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191653.702160 3649968 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191653.702168 3649963 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191653.702168 3649966 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191653.702176 3649970 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:13.862495: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-14 10:14:13.862495: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-14 10:14:13.862491: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-14 10:14:13.862491: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-14 10:14:13.862516: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-14 10:14:13.862852: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-14 10:14:13.863125: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-14 10:14:13.863212: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Starting DDP training with 8 GPUs
+Starting DDP training with 8 GPUs
+Starting DDP training with 8 GPUs
+Starting DDP training with 8 GPUs
+Starting DDP training with 8 GPUs
+Starting DDP training with 8 GPUs
+Starting DDP training with 8 GPUs
+Starting DDP training with 8 GPUs
+2025-08-14 10:14:23.905171: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:23.920719: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191663.931322 3650232 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191663.938976 3650232 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191663.945915 3650202 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191663.952516 3650202 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.034967: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:24.047461: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.057479 3650194 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:24.062930: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:24.063270: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191664.064412 3650194 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.064499: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.068949 3650197 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:24.073398: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191664.075258 3650197 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.078569 3650196 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.078732 3650209 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.082809 3650196 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191664.084058 3650209 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.087093 3650192 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.087787 3650213 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.091932 3650213 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191664.094374 3650192 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.212531: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:24.217105: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.227148 3650201 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.231413 3650201 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.231636 3650190 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.236031 3650190 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.236441: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.250899 3650246 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.255616 3650246 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.268676: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.283010 3650198 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.287443 3650198 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.318741: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.332792 3650223 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.336945 3650223 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.393005: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.406086 3650195 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.409903 3650195 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.453862: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:24.456553: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.467689 3650210 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.469479 3650245 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.471926 3650210 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191664.473434 3650245 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.540732: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.554055 3650193 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.558204 3650193 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.609104: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:24.610912: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.624689 3650191 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.628620 3650191 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.634029 3650244 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.641689 3650244 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.684105: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.696960 3650221 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191664.700711 3650221 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:24.971405: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191664.996505 3650255 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.007714: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.007837 3650255 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.033932 3650230 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.040174 3650230 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.079606: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.089928: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.102011 3650212 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.108804 3650212 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.116927 3650235 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.124985 3650235 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.125537: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.152455: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.152607 3650228 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.154444: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.155185: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.161069 3650228 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.179083 3650206 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.180349 3650253 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.183799 3650240 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.187638 3650206 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.187923 3650253 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.191257 3650240 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.201788: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.211025: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.215970: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.220921: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.226323 3650247 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.233540 3650247 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.235051: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.235207 3650220 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.241269 3650226 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.243145 3650220 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.243809 3650207 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.248834 3650226 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.250679 3650207 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.262124 3650211 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.268952 3650211 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.296894: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.308027: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.317507: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.322820 3650203 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.324265: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.330869 3650203 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.331737 3650249 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.336935: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.339663 3650233 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.339833 3650249 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.342404: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.345428 3650199 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.345942 3650233 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.346908: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.352051 3650199 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.356728: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.358635 3650236 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.364363 3650236 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.369133 3650251 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.372905 3650257 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.375382: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.375573: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.376155 3650251 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.378470: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.379395 3650257 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.380101 3650216 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.386889 3650216 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.389079: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.390987: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.398772: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.400578 3650238 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.400587 3650256 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.403791 3650241 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.405020: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.408151 3650238 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.408191 3650256 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.414121 3650222 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.416595 3650200 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.418324 3650241 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.420197 3650219 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.421706 3650222 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.424506 3650200 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.426890 3650219 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.427532 3650239 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.433594 3650239 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.472984: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.496827 3650189 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.504345 3650189 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.522064: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.530271: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.533707: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.539872: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.549613 3650229 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.554377: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.551901: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.557957 3650229 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.559543 3650227 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.564143 3650218 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.567492 3650227 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.571388 3650218 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.578649 3650224 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.579797: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.582535 3650234 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.584690 3650224 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.588370: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.596867 3650234 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.604940 3650258 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.601587 3650248 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.612804 3650258 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.613697 3650248 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.655379 3650204 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.661934 3650204 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.736104: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.765897: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.773703: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.776437: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.779488 3650208 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.798495 3650254 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.800524 3650250 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.806140 3650254 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.808780 3650250 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1755191665.815762 3650208 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.829819 3650231 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2025-08-14 10:14:25.831325: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1755191665.837961 3650231 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2025-08-14 10:14:25.844416: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2025-08-14 10:14:25.844851: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.862525 3650217 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.869476 3650217 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.869494 3650252 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.878042 3650252 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1755191665.901343 3650243 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1755191665.908259 3650243 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 6 expert models...
+Cache directory: /home/jacob/.cache/huggingface/hub
+============================================================
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading models from cache: /home/jacob/.cache/huggingface/hub
+
+Loading expert 1/6: mistralai/Mistral-7B-v0.1
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:13<00:13, 13.92s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.68s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.01s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.04s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.95s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.99s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.98s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.87s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.75s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.69s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.90s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.77s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.86s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.79s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:16<00:16, 16.94s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.26s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.87s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.24s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.98s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.05s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.85s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:19<00:19, 19.82s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.35s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.87s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.57s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.90s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.85s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.96s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.95s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.42s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.10s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:19<00:19, 19.15s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.33s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.48s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.45s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.98s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.99s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.93s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.94s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.98s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.54s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.12s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.78s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.87s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.96s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.87s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:19<00:19, 19.29s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.95s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.13s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.17s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.86s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.10s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.30s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.71s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.28s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.02s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:23<00:23, 23.05s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:23<00:23, 23.04s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.51s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:21<00:21, 21.11s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.38s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.84s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.89s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:18<00:18, 18.18s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:35<00:00, 18.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:35<00:00, 17.84s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.87s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.78s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.77s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.65s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.69s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.77s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.65s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.57s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.65s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.06s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.19s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.03s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.13s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.33s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.27s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 19.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.97s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.96s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.80s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 19.08s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.93s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.67s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.64s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.35s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.11s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.24s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 19.28s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 19.00s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.38s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.11s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.26s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.35s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.27s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.04s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.08s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.68s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.42s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.69s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.42s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.83s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.58s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.84s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.55s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.58s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.98s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.66s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.79s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.75s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.26s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.18s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.91s/it]
+
+Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.60s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.58s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.55s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.31s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.23s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.90s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.19s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.85s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.21s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.08s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.60s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.55s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.13s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.20s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.85s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.76s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:41<00:00, 20.80s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:41<00:00, 20.57s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.49s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.15s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.75s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 20.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.95s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.85s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.95s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.80s/it]
+
+Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.70s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.62s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.83s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.78s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.69s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.60s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.47s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.12s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:45<00:00, 22.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:45<00:00, 22.59s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:45<00:00, 22.52s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:45<00:00, 22.60s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.43s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.06s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.45s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.29s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.44s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:42<00:00, 21.28s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.49s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.11s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.13s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.12s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.12s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.58s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.19s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.18s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.62s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.53s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.13s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.75s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.36s/it]
+✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]✓ Loaded mistralai/Mistral-7B-v0.1 from cache
+
+Loading expert 2/6: meta-math/MetaMath-Mistral-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]

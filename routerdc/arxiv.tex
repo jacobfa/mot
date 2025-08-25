@@ -1,0 +1,1323 @@
+\documentclass{article}
+
+% if you need to pass options to natbib, use, e.g.:
+\PassOptionsToPackage{numbers, compress}{natbib}
+% before loading neurips_2024
+
+% ready for submission
+% \usepackage{neurips_2024}
+\usepackage{wrapfig}
+\usepackage{bbm}
+
+% Recommended, but optional, packages for figures and better typesetting:
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subfigure}
+\usepackage[T1]{fontenc}
+\usepackage{caption}
+\usepackage{booktabs} % for professional tables
+%\usepackage{hyperref}
+\usepackage[pagebackref=false,breaklinks=true,colorlinks,bookmarks=false]{hyperref}
+\hypersetup{linkcolor=[rgb]{0.7,0.1,0.1}}
+\hypersetup{citecolor=[rgb]{0.4,0.15,0.95}}
+\usepackage{algorithm}
+%\usepackage{algorithmic}
+\usepackage{algpseudocode}
+%\RequirePackage{algorithm}
+%\RequirePackage{algorithmic}
+%\usepackage{algpseudocode}
+
+\usepackage{colortbl}
+
+% For theorems and such
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+
+% if you use cleveref..
+\usepackage[capitalize,noabbrev]{cleveref}
+\usepackage{colortbl}
+\usepackage{nicematrix}
+% new
+\usepackage[inline, shortlabels]{enumitem}
+\usepackage{multirow}
+
+\usepackage{amsthm}
+\usepackage{amsmath,amsfonts,bm}
+\usepackage{nicefrac}
+\usepackage{array}
+\usepackage{wrapfig}
+
+%\usepackage{hyperref}
+\usepackage{url}
+\usepackage{pbox}
+
+%\usepackage{tcolorbox}
+
+\newcommand{\llm}{{\textsf{LLM}}}
+\definecolor{bluex}{rgb}{0.27, 0.42, 0.81}
+\definecolor{purplex}{HTML}{9564bf}
+\definecolor{red3}{HTML}{C52A20}
+\definecolor{red2}{HTML}{B36A6F}
+\definecolor{red1}{HTML}{FFb5b5}
+\definecolor{purple}{HTML}{B36A6F}
+\definecolor{darkyellow}{HTML}{D5BA82}
+\definecolor{blue1}{HTML}{508AB2}
+\definecolor{blue2}{HTML}{C4E4E3}
+\definecolor{green1}{HTML}{A1D0C7}
+\definecolor{green2}{HTML}{BFF6BA}
+\definecolor{green3}{HTML}{028100}
+\definecolor{teal}{HTML}{508AB2}
+\definecolor{Gray}{gray}{0.94}
+\definecolor{orange3}{HTML}{c28c69}
+\definecolor{blue3}{HTML}{3b75af}
+
+\usepackage{pifont}% http://ctan.org/pkg/pifont
+\newcommand{\cmark}{\text{\ding{51}}}
+\newcommand{\xmark}{\text{\ding{55}}}
+
+% theorem
+\usepackage[listings]{tcolorbox}
+\tcbuselibrary{listings,theorems}
+\newtcolorbox{mybox}{colback=white!5!white,colframe=black!75!black, left=.05in, right=.05in}
+
+\newtcbtheorem{emptybox}{}%
+{colback=green2!5,colframe=blue1,fonttitle=\bfseries,theorem style=plain, left=.0in, right=.0in,bottom=.02in, top=.02in,terminator sign none}{emptybox}
+\newtcbtheorem[]{emptyboxx}{A Simple Template For Creating Backward Question}%
+{colback=green2!5,colframe=blue1,fonttitle=\bfseries,theorem style=plain, left=.0in, right=.0in,bottom=.02in, top=.02in,terminator sign none}{emptyboxx}
+\newtcbtheorem{bth}{Theoreme}
+{colback=red!20,colframe=red,theorem style=plain,fonttitle=\bfseries,coltitle=black,terminator sign none}{th}
+
+\newtcbtheorem[]{exmp}{Example}%
+{colback=green2!5,colframe=blue1,fonttitle=\bfseries, left=.02in, right=.02in,bottom=.02in, top=.02in}{exmp}
+\newtcbtheorem[]{prompt}{Template For Creating Backward Question}%
+{colback=green!5,colframe=green!35!black,left=.0in, right=.0in,bottom=.02in, top=.02in,fonttitle=\bfseries}{th}
+\newtcbtheorem[number within=section]{thm}{Theorem}%
+{colback=green!5,colframe=green!35!black,fonttitle=\bfseries}{th}
+\newtcbtheorem[number within=section]{corr}{Corollary}%
+{colback=green!5,colframe=green!35!black,fonttitle=\bfseries}{th}
+\newtcbtheorem{method}{Method}%
+{colback=green!5,colframe=green!35!black,fonttitle=\bfseries}{th}
+
+\newtcbtheorem{ebox}{}
+{colback=green2!5,colframe=blue1, left=.02in, right=.02in,bottom=.02in,title empty, top=.02in, theorem style=plain apart,frame empty}{ebox}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% THEOREMS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator{\egg}{EGG}
+\DeclareMathOperator{\eer}{EER}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\softmax}{softmax}
+
+
+\DeclareMathOperator{\vect}{vec}
+\DeclareMathOperator{\sign}{sign}
+\newcommand{\acc}{\textsf{Acc}}
+\newcommand{\bE}{\mathbb{E}}
+\newcommand{\bR}{\mathbb{R}}
+\newcommand{\bS}{\mathbb{S}}
+\newcommand{\bU}{\mathbb{U}}
+\newcommand{\bK}{\mathbb{K}}
+\newcommand{\bV}{\mathbb{V}}
+\newcommand{\bP}{\mathbb{P}}
+\newcommand{\ws}[1]{{\color{cyan}(Weisen: #1)}}
+\newcommand{\sh}[1]{{\color{teal}(Shuhao: #1)}}
+
+
+\newcommand{\metaloss}{\mathcal{L}_{\text{meta}}}
+\newcommand{\STAB}[1]{\begin{tabular}{@{}c@{}}#1\end{tabular}}
+
+\newcommand{\bone}{{\bf 1}}
+\newcommand{\bzero}{{\bf 0}}
+\newcommand{\ie}{i.e.}
+\newcommand{\eg}{e.g.}
+\newcommand{\sspan}{\text{span}}
+\newcommand*{\escape}[1]{\texttt{\textbackslash#1}}
+
+\newcommand{\uniform}{{\textsf{Uniform}}}
+
+% mathcal type
+\newcommand{\hX}{\mathcal{X}}
+\newcommand{\hA}{\mathcal{A}}
+\newcommand{\hB}{\mathcal{B}}
+\newcommand{\hC}{\mathcal{C}}
+\newcommand{\hD}{\mathcal{D}}
+\newcommand{\hE}{\mathcal{E}}
+\newcommand{\hF}{\mathcal{F}}
+\newcommand{\hG}{\mathcal{G}}
+\newcommand{\hH}{\mathcal{H}}
+\newcommand{\hI}{\mathcal{I}}
+\newcommand{\hJ}{\mathcal{J}}
+\newcommand{\hK}{\mathcal{K}}
+\newcommand{\hL}{\mathcal{L}}
+\newcommand{\hM}{\mathcal{M}}
+\newcommand{\hN}{\mathcal{N}}
+\newcommand{\hO}{\mathcal{O}}
+\newcommand{\hP}{\mathcal{P}}
+\newcommand{\hQ}{\mathcal{Q}}
+\newcommand{\hR}{\mathcal{R}}
+\newcommand{\hS}{\mathcal{S}}
+\newcommand{\hT}{\mathcal{T}}
+\newcommand{\hU}{\mathcal{U}}
+\newcommand{\hV}{\mathcal{V}}
+\newcommand{\hW}{\mathcal{W}}
+\newcommand{\hY}{\mathcal{Y}}
+\newcommand{\hZ}{\mathcal{Z}}
+
+\newcommand{\bI}{\mathbb{I}}
+
+% vector type
+\newcommand{\va}{{\bf a}}
+\newcommand{\vb}{{\bf b}}
+\newcommand{\vc}{{\bf c}}
+\newcommand{\vd}{{\bf d}}
+\newcommand{\ve}{{\bf e}}
+\newcommand{\vf}{{\bf f}}
+\newcommand{\vg}{{\bf g}}
+\newcommand{\vh}{{\bf h}}
+\newcommand{\vi}{{\bf i}}
+\newcommand{\vj}{{\bf j}}
+\newcommand{\vk}{{\bf k}}
+\newcommand{\vl}{{\bf l}}
+\newcommand{\vm}{{\bf m}}
+\newcommand{\vn}{{\bf n}}
+\newcommand{\vo}{{\bf o}}
+\newcommand{\vp}{{\bf p}}
+\newcommand{\vq}{{\bf q}}
+\newcommand{\vr}{{\bf r}}
+\newcommand{\vs}{{\bf s}}
+\newcommand{\vt}{{\bf t}}
+\newcommand{\vu}{{\bf u}}
+\newcommand{\vv}{{\bf v}}
+\newcommand{\vw}{{\bf w}}
+\newcommand{\vx}{{\bf x}}
+\newcommand{\vy}{{\bf y}}
+\newcommand{\vz}{{\bf z}}
+
+% matrix type
+\newcommand{\vA}{{\bf A}}
+\newcommand{\vB}{{\bf B}}
+\newcommand{\vC}{{\bf C}}
+\newcommand{\vD}{{\bf D}}
+\newcommand{\vE}{{\bf E}}
+\newcommand{\vF}{{\bf F}}
+\newcommand{\vG}{{\bf G}}
+\newcommand{\vH}{{\bf H}}
+\newcommand{\vI}{{\bf I}}
+\newcommand{\vJ}{{\bf J}}
+\newcommand{\vK}{{\bf K}}
+\newcommand{\vL}{{\bf L}}
+\newcommand{\vM}{{\bf M}}
+\newcommand{\vN}{{\bf N}}
+\newcommand{\vO}{{\bf O}}
+\newcommand{\vP}{{\bf P}}
+\newcommand{\vQ}{{\bf Q}}
+\newcommand{\vR}{{\bf R}}
+\newcommand{\vS}{{\bf S}}
+\newcommand{\vT}{{\bf T}}
+\newcommand{\vU}{{\bf U}}
+\newcommand{\vV}{{\bf V}}
+\newcommand{\vW}{{\bf W}}
+\newcommand{\vX}{{\bf X}}
+\newcommand{\vY}{{\bf Y}}
+\newcommand{\vZ}{{\bf Z}}
+
+\newcommand{\bc}{{\underline{c}}}
+\newcommand{\uc}{{\bar{c}}}
+
+%frak
+\newcommand{\fD}{\mathfrak{D}}
+\newcommand{\fP}{\mathfrak{P}}
+
+\DeclareMathOperator{\ber}{\textsf{Ber}}
+\DeclareMathOperator{\var}{\textsf{Var}}
+\DeclareMathOperator{\trace}{\textsf{Trace}}
+\DeclareMathOperator{\kl}{\textsf{KL}}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\hbeta}{\textsf{Beta}}
+\DeclareMathOperator{\ssim}{\textsf{sim}}
+
+\newcommand{\fracsam}{\text{\%SAM}}
+
+\newcommand{\vomega}{{\boldsymbol \omega}}
+\newcommand{\vgamma}{{\boldsymbol \gamma}}
+\newcommand{\vnu}{{\boldsymbol \nu}}
+\newcommand{\vtau}{{\boldsymbol \tau}}
+\newcommand{\vpsi}{{\boldsymbol \psi}}
+\newcommand{\vtheta}{{\boldsymbol \theta}}
+\newcommand{\vbeta}{{\boldsymbol \beta}}
+\newcommand{\vmu}{{\boldsymbol \mu}}
+\newcommand{\vepsilon}{{\boldsymbol \epsilon}}
+\newcommand{\vPsi}{{\boldsymbol \Psi}}
+\newcommand{\vSigma}{{\boldsymbol \Sigma}}
+\newcommand{\vxi}{{\boldsymbol \xi}}
+\newcommand{\vzeta}{{\boldsymbol \zeta}}
+\newcommand{\valpha}{{\boldsymbol \alpha}}
+
+\newcommand*\numcircledmod[1]{\raisebox{.5pt}{\textcircled{\raisebox{-.9pt} {#1}}}}
+\newcommand*\ceil[1]{\lfloor {#1} \rfloor}
+\newcommand*\cboxa[1]{\colorbox[HTML]{c8e9c8}{#1}}
+\newcommand*\cboxb[1]{\colorbox[HTML]{c5dced}{#1}}
+\newcommand*\magentabox[1]{\colorbox{magenta!20}{#1}}
+\newcommand*\cyanbox[1]{\colorbox{cyan!20}{#1}}
+\newcommand*\grayboxa[1]{\colorbox{lightgray!30}{#1}}
+\newcommand*\grayboxb[1]{\colorbox{lightgray!70}{#1}}
+\newcommand*\grayboxc[1]{\colorbox{lightgray!10}{#1}}
+\newcommand*\demobox[1]{\pbox{.7\textwidth}{#1}}
+
+\newcommand\Mark[1]{\textsuperscript#1}
+
+
+
+\def\boxit#1{%
+	\smash{\fboxsep=0pt\llap{\rlap{\fbox{\strut\makebox[#1]{}}}~}}\ignorespaces
+}
+
+\newcommand{\TODO}{{\color{red}[TODO] }}
+
+
+\newcommand\blfootnote[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}\footnote{#1}%
+  \addtocounter{footnote}{-1}%
+  \endgroup
+}
+
+
+% to compile a preprint version, e.g., for submission to arXiv, add add the
+% [preprint] option:
+% \usepackage[preprint]{neurips_2024}
+
+
+% to compile a camera-ready version, add the [final] option, e.g.:
+\usepackage[final]{neurips_2024}
+
+
+% to avoid loading the natbib package, add option nonatbib:
+%    \usepackage[nonatbib]{neurips_2024}
+
+
+
+\title{RouterDC: Query-Based \underline{Router} by \underline{D}ual \underline{C}ontrastive Learning for Assembling Large Language Models}
+
+
+
+\author{
+Shuhao~Chen\textsuperscript{1,~$\star$}, 
+Weisen~Jiang\textsuperscript{1,~2,~$\star$},~Baijiong~Lin\textsuperscript{3},~James T. Kwok\textsuperscript{2},~Yu~Zhang\textsuperscript{1,~$\dagger$} 
+\\
+$^1$Southern University of Science and Technology \\
+$^2$The Hong Kong University of Science and Technology \\
+$^3$The Hong Kong University of Science and Technology~(Guangzhou) \\
+{\tt\small 12232388@mail.sustech.edu.cn, jamesk@cse.ust.hk} \\
+{\tt\small \{waysonkong@gmail.com, bj.lin.email, yu.zhang.ust\}@gmail.com}
+}
+
+
+\begin{document}
+
+\blfootnote{\textsuperscript{$\star$}Equal contribution \quad \textsuperscript{\textdagger}Corresponding author}
+
+\maketitle
+
+
+\begin{abstract}
+Recent works show that assembling multiple off-the-shelf large language models (LLMs) can harness their complementary abilities.
+To achieve this,
+routing is a promising method, which learns a router to select the most suitable LLM for each query. 
+However, existing routing models are ineffective when multiple LLMs perform well for a query. 
+To address this problem, in this paper, we propose a method called query-based Router by Dual Contrastive learning (RouterDC). The RouterDC model consists of an encoder and LLM embeddings, and we propose two contrastive learning losses to train the RouterDC model. 
+Experimental results show that RouterDC is effective in assembling LLMs and largely outperforms individual top-performing LLMs as well as existing routing methods on both in-distribution (+2.76\%) and out-of-distribution (+1.90\%) tasks. 
+Source code is available at \url{https://github.com/shuhao02/RouterDC}.
+
+
+\end{abstract}
+
+\begin{figure}[!h]
+\vskip -.2in
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{framework.pdf}
+\vspace{-.2in}
+\caption{The inference pipeline of RouterDC. The encoder $\hE$ and the LLM embeddings $\vk$'s are trainable parameters, while the LLMs are frozen.}
+\label{fig:overview}
+\end{minipage}  \hfill
+\begin{minipage}[b]{0.49\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{llm-routing-radar.pdf}
+\vspace{-.2in}
+\caption{Testing accuracy of candidate LLMs and our RouterDC on in-distribution and out-of-distribution tasks.}
+\label{fig:radar}
+\end{minipage}
+\vskip -.2in
+\end{figure}
+
+\section{Introduction}
+Large language models (LLMs) have demonstrated remarkable capabilities across various tasks. Many LLMs are publicly available online, such as Mistral~\cite{jiang2023mistral}, LLaMA-2~\cite{touvron2023llama}, and LLaMA-3~\cite{dubey2024llama}. Those LLMs have been further fine-tuned to be generalists or specialists. For example, MetaMath~\cite{yu2023metamath} excels in solving mathematical reasoning problems. Since those LLMs are pre-trained or fine-tuned with various data, they typically exhibit varying strengths and weaknesses across different tasks \cite{jiang2023llm,lu2023routing}. Therefore, assembling multiple off-the-shelf LLMs can harness their complementary abilities, resulting in better performance than relying on a single LLM.
+
+LLM ensembling is a straightforward method to assemble LLMs, which feeds the query to all candidate LLMs and merges all outputs into a final answer by majority voting~\cite{ li2024agents, wang2023selfconsistency} or pairwise ranking~\cite{jiang2023llm}. However, this approach is computationally prohibitive as it requires generating outputs with all candidate LLMs during inference. To tackle this issue, recent works~\cite{shnitzer2023large, lu2023routing, srivatsa2024harnessing} propose to learn a router to select a suitable LLM for each query. 
+During inference,
+routing is much more efficient than ensembling as it only needs to perform inference on the selected LLM.
+
+
+The current state-of-the-art routing method is
+ZOOTER~\cite{lu2023routing}.
+To train a router, ZOOTER scores the outputs of candidate LLMs as the supervision signal via an off-the-shelf reward model and then learns the router by minimizing the Kullback-Leibler divergence~\cite{kullback1951information} between the selection probability from the router and the softmax normalized score. However, this loss is inappropriate when multiple LLMs perform well for a query. Figure~\ref{fig:score-dist} shows the scores of seven LLMs for an example query, where the top three LLMs have significantly higher scores than the bottom three LLMs. After the softmax normalization, the scores are small, leading the router to generate small probabilities on the top LLMs. Moreover, the normalized score tends to be uniform, which is not a strong supervision signal for learning the router. Figure~\ref{fig:score-difference-dist} shows that the score difference between the top two LLMs is usually tiny (under the experimental setting in Section~\ref{sec:exp_setup}), indicating that the loss used in ZOOTER is suboptimal.
+
+
+In this paper, we propose a query-based \textbf{Router} by \textbf{D}ual \textbf{C}ontrastive learning (RouterDC). The RouterDC consists of an encoder, whose architecture is a small language model, and learnable LLM embeddings for candidate LLMs.
+For each query, we first score the candidate LLMs by comparing their predictions with the gold label. Instead of directly aligning the score distribution, we leverage the score to choose the top-performing and bottom-performing LLMs and then propose a \textit{sample-LLM contrastive loss} to pull the query embedding (extracted by the encoder) close to the embeddings of top LLMs while pushing far away from the embeddings of bottom LLMs. 
+Based on this loss, our RouterDC could equally select one of top-performing LLMs for a query and hence alleviate the shortcoming of ZOOTER introduced previously. 
+We empirically observe that training the router using the sample-LLM contrastive loss alone is not stable as 
+similar queries can have dissimilar embeddings and be assigned to different LLMs.
+To improve the training stability, we cluster all the training queries into multiple groups and design a \textit{sample-sample contrastive loss} to 
+maximize the similarity between queries in the same group while minimizing the similarity between queries from different groups. 
+
+\begin{figure}[t]
+\vskip -.1in
+\begin{minipage}{0.68\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{distribution_slide.pdf}
+\vspace{-.06in}
+\caption{Score distributions of LLMs on an example query (w/ or w/o normalization).}
+\label{fig:score-dist}
+\end{minipage} \hfill
+\begin{minipage}{0.28\linewidth}
+\centering
+\vspace{.12in}
+\includegraphics[width=0.99\linewidth]{ Difference_distribution.pdf}
+\vspace{-.2in}
+\caption{Distribution of the score difference between the top two LLMs.}
+\label{fig:score-difference-dist}
+\end{minipage}
+\vskip -.25in
+\end{figure}
+
+
+We conduct experiments on challenging reasoning tasks (language understanding, code generation, and mathematical reasoning) to evaluate the proposed RouterDC in both in-distribution and out-of-distribution settings.
+Empirical results show that RouterDC can harness the complementary potentials of LLMs, achieving state-of-the-art performance.
+Moreover, RouterDC outperforms existing routing methods by a large margin, showing that the proposed two contrastive losses are more beneficial for training the RouterDC.
+
+Our contributions are summarized as follows.
+\begin{enumerate*}[(i), series = tobecont, itemjoin= \quad]
+\item We propose a \textit{novel framework} to learn a router to select the suitable LLM for each query by dual contrastive learning,
+which consists of sample-LLM and sample-sample contrastive losses;
+\item The proposed RouterDC is \textit{parameter-efficient} (has less than 100M parameters) and \textit{computation-efficient} (without backpropagating the gradients through LLMs) in training. 
+Moreover,
+RouterDC is also efficient in inference ($6\times$ faster than Voting) as it only requires computation cost for the selected LLM and negligible cost for the router;
+\item Experimental results show that RouterDC \textit{effectively assembles LLMs} and outperforms individual top-performing LLMs as well as existing routing methods on both in-distribution (+2.76\%) and out-of-distribution (+1.90\%) tasks.
+\end{enumerate*}
+
+
+
+\vspace{-0.1in}
+\section{Related Work} \label{sec:related-work}
+
+
+\vspace{-0.05in}
+\textbf{Large Language Models (LLMs).}
+LLMs have achieved great success in natural language processing and many foundation models have been released online~\cite{jiang2023mistral, touvron2023llama, dubey2024llama}.
+Many prior works~\cite{yu2023metamath, tunstall2023zephyr,Chinese-Mistral,dolphin-2.9-llama3-8b,dolphin-2.6-mistral-7b, roziere2023code, vigogne, luo2023wizardmath} focus on fine-tuning those foundation models to obtain specialized LLMs for solving versatile tasks, for example, language understanding~\cite{Chinese-Mistral, vigogne}, code generation~\cite{roziere2023code, dolphin-2.6-mistral-7b},
+and mathematical reasoning~\cite{yu2023metamath,luo2023wizardmath}.
+In this paper, we study the problem of assembling LLMs to harness their strengths by a router.
+
+\textbf{LLM Ensembling.}
+The goal of LLM ensembling is to 
+leverage multiple LLMs to boost performance compared with a single model across various downstream tasks.
+Voting~\cite{li2024agents, wang2023selfconsistency} is a simple but effective ensemble method.
+Jiang et al.~\cite{jiang2023llm} further
+propose PairRanker and GenFuser to generate an improved output from 
+the outputs of all LLMs, which needs to call LLMs $\hO(T^2)$ times with $T$ as the number of LLMs.
+LLM cascading~\cite{chen2023frugalgpt, gupta2024language, nie2024online, yue2024large}
+query a list of LLMs (whose capacity depends on the model size) sequentially
+until an LLM's output is satisfied (i.e., having a significantly high confidence score), which is returned as the final output. 
+Fusion of Experts~\cite{wang2024fusing} concatenates all LLMs outputs to build the final output and casts it as a supervised learning problem.
+Unlike the aforementioned ensembling methods which require querying the LLMs at least $\hO(T)$ times in inference, our RouterDC is much more efficient as it only needs to call the selected LLM once.
+
+\textbf{LLM Routing.}
+LLM routing aims to select the most suitable model for a query without calling all LLMs.
+Many works have been proposed to design an effective routing strategy.
+Shnitzer et al.~\cite{shnitzer2023large} propose a collection of binary classifiers to evaluate the correctness of each LLM.
+Lu et al.~\cite{lu2023routing} propose ZOOTER to align a router with the supervision from the reward model.
+LoraRetriever~\cite{zhao2024loraretriever} propose a task-wise router to select the LLM by predicting the task identity of the query.
+Srivatsa et al.~\cite{srivatsa2024harnessing} explore the routing ability using both classifier-based and clustering-based approaches.
+Though those routers are cost-effective, they neglect the fact that multiple LLMs can be well-suited to answer a single query.
+In contrast, the proposed RouterDC leverages contrastive losses to simultaneously consider the strengths of several powerful LLMs. 
+
+\textbf{Contrastive Learning.}
+Contrastive learning 
+learns effective representations by distinguishing between similar and dissimilar pairs of data points.
+It has been widely used in various tasks, such as
+visual representation learning~\cite{chen2020simple, he2020momentum}, sentence representation leaning~\cite{gao2021simcse, wu2020clear, seonwoo2022ranking}, and vision-language alignment~\cite{radford2021learning, zhou2022learning}.
+In this paper, we propose two contrastive losses to learn the RouterDC for assembling LLMs.
+
+\vspace{-0.05in}
+\section{Methodology} \label{sec:method}
+In this section, we propose RouterDC, a framework for learning a query-based router to assemble LLMs.
+An overview is illustrated in Figure~\ref{fig:overview}.
+We introduce the problem of router learning in Section~\ref{sec:problem} and design a scoring method to measure the performance of LLMs on each training query (Section~\ref{sec:scoring}).
+Next, we propose two contrastive losses to train the router, including a sample-LLM contrastive loss for learning the routing strategy (Section~\ref{sec:sampe-llm}) and a sample-sample contrastive loss for improving training stability (Section~\ref{sec:ss_contrastive_training}).
+The training and inference procedures are provided in Algorithm~\ref{alg:training}.
+
+\vspace{-0.05in}
+\subsection{Problem Formulation} \label{sec:problem}
+
+Consider a set of LLMs $\{\hM_t: t=1,\dots, T\}$ and a training set $\hD_{\text{train}}=\{(\vx_i, y_i): i=1,\dots, n\}$,
+where $\vx_i$ is a query (i.e., question) and $y_i$ is its answer (i.e., ground truth).
+Usually, no single LLM is universally suitable for all queries in $\hD_{\text{train}}$. 
+Moreover, LLMs are diverse and have different architectures (e.g., Mistral-based~\cite{jiang2023mistral}, LLaMA-based~\cite{dubey2024llama}),
+making it infeasible to merge all LLMs into a single model~\cite{matena2022merging, ilharco2023editing, jin2023dataless}.
+In this paper, we study the problem of assembling LLMs by learning a router to select the suitable LLM for each query.
+The router takes $\vx$ as input and produces the probability distribution of $T$ LLMs being selected.
+As training and testing queries may come from different data distributions, the learned router is expected to generalize well on both in-distribution and out-of-distribution scenarios.
+
+\vspace{-0.05in}
+\subsection{Scoring} \label{sec:scoring}
+
+
+To learn the router,
+we need to design a scoring method to assess the performance of LLMs on queries.
+For an \textit{open-ended} generation query $\vx_i$ (requiring a long answer, e.g., GSM8K~\cite{cobbe2021training}, with an example shown in Example~\ref{exmp:demo}), 
+one can directly compare the ground truth $y_i$ with the output of the LLM $\hat{y}_i^{(t)} = \hM_t(\vx_i)$ generated by greedy decoding.
+Though greedy decoding is simple and efficient, its inherent shortsightedness often prevents it from discovering the optimal solution. 
+Conversely, sampling, like beam sampling~\cite{van2008beam}, is an advanced approach that is widely used in practice as it explores multiple alternatives in the search space, potentially leading to better results.
+We feed the query $\vx_i$ to the LLM $\hM_t$ $M$ times to obtain outputs $\{\hat{y}_{i, m}^{(t)}: m=1, \dots, M\}$.
+Then, we define the score of LLM $\hM_t$ on the query $\vx_i$ as: 
+\begin{align}
+s_{i}^{(t)} &= 
+\frac{1}{M} \sum_{m=1}^M \text{evaluate} (\hat{y}_{i,m}^{(t)}, y_{i}),
+\end{align}
+where $\text{evaluate}(\hat{y}, y)$ gives 1 if the prediction $\hat{y}$ is correct otherwise $0$.
+
+
+
+For a \textit{multiple-choice question} $\vx_i$ with an option set $\hA_{i}$ (e.g., MMLU~\cite{hendrycks2020measuring},
+% , CMMLU~\cite{li2023cmmlu}, ARC~\cite{clark2018think}, 
+as an example shown in Example~\ref{exmp:demo}),
+sampling is unnecessary as 
+we can simply define the score based on the probability of options, i.e.,
+\begin{align}
+\label{eqa:multiple_choice_score}
+ s_{i}^{(t)} = 
+\begin{cases}
+    \frac{\bP_{\hM_t} (\hat y_{i}^{(t)}|\vx_{i})}{\sum_{a \in \hA_{i} } \bP_{\hM_t} (a|\vx_{i})} & \text{if} \quad  \hat{y}_{i}^{(t)} = y_{i}\\
+    0 & \text{otherwise}
+\end{cases}
+\end{align}
+where $\bP_{\hM_t} (a|\vx_{i})$ is the probability of option $a$ predicting by the LLM $\hM_t$. 
+According to Eq.~\eqref{eqa:multiple_choice_score}, when the LLM $\hM_t$ outputs a correct option (i.e., $\hat{y}_{i}^{(t)} = y_{i}$),
+we normalize the probability to make it comparable across different LLMs, which will be used in Section~\ref{sec:sampe-llm};
+When the LLM $\hM_t$ generates a wrong option, 
+$s_{i}^{(t)}$ is set to $0$ to punish $\hM_t$
+for $\vx_i$.
+Based on the scores $\{s_{i}^{(t)}: t=1,\dots, T\}$, 
+we introduce a sample-LLM contrastive loss in the next section.
+
+\begin{exmp}{}{demo}
+An \textit{open-ended} question from GSM8K~\cite{cobbe2021training}: \\
+\textbf{Question:} Tim has 30 less apples than Martha, and Harry has half as many apples as Tim. If Martha has 68 apples, how many apples does Harry have? \\
+\textbf{Answer:} \boxed{\text{Tim has 68-30 = 68-30=38 apples. Harry has 38/2 = 38/2=19 apples. \#\#\#\# 19}} \\
+
+A \textit{multiple-choice} question from MMLU~\cite{hendrycks2020measuring}: \\
+\textbf{Question:} An object is placed 100cm from a plane mirror. How far is the image from the object? \\
+\textbf{Options:} 	
+A. 50cm \quad B. 100cm \quad C. 200cm \quad D. 300cm \\
+\textbf{Answer:} \boxed{\text{C}}
+\end{exmp}
+
+\subsection{Sample-LLM Contrastive Loss}
+\label{sec:sampe-llm}
+
+% We illustrate the architecture of our router.
+As illustrated in Figure \ref{fig:overview}, The proposed RouterDC consists of an encoder $\hE(\vx; \vw)$ parameterized by $\vw$ (where in our experiments $\hE(\vx; \vw)$ uses a small language model mDeBERTaV3-base~\cite{he2021debertav3}) to map $\vx$ into an embedding in $\bR^p$, and $T$ learnable LLM embeddings $\{\vk_t\in \bR^p: t=1, \dots, T\}$ for the $T$ LLMs.
+For a query $\vx_i$, the RouterDC generates a selection probability distribution over $T$ LLMs as
+\begin{align}
+R(\vx_i; \vtheta) = \text{softmax} \left[\text{sim}(\hE(\vx_i; \vw), \vk_{1}), \dots, \text{sim}(\hE(\vx_i; \vw), \vk_{T})\right],
+\end{align}
+where $\vtheta\equiv \{\vw, \vk_1, \vk_2, \dots, \vk_T\}$ denotes the set of the parameters in RouterDC, $\text{sim}(\cdot, \cdot)$ denotes the cosine similarity, and $\text{softmax}(\cdot)$ denotes the softmax normalization.
+
+One can train the router by minimizing the distance between the output of the router and a score distribution over $\{s_i^{(t)}: t=1, \dots, T\}$, i.e.,
+$\min_{\vtheta} \sum_{(\vx_i, y_i)\in \hD_{\text{train}}}\textsf{KL}\left(R(\vx_i; \vtheta), \text{softmax}[s_i^{(1)}, \dots, s_i^{(T)}]\right)$,
+where $\textsf{KL}(\cdot, \cdot)$ is the Kullback-Leibler divergence~\cite{kullback1951information}.
+This KL loss is recently used in \citep{lu2023routing} for LLM routing, but we argue that it may not be a good proxy for training the router since the goal of the router is to assign queries to \textit{top-performing} LLMs instead of aligning the scores with $R(\vx_i; \vtheta)$, particularly for the \textit{bottom-performing} LLMs.
+
+
+We draw inspiration from contrastive learning \citep{ni2021sentence, izacard2021unsupervised} and propose a sample-LLM contrastive loss to learn the router.
+For a query $\vx_i$,
+we construct its positive LLMs index set $\hI_{i}^{+}$ and its negative LLMs index set $\hI_{i}^{-}$ based on the scores $\{s_{i}^{(t)}:t=1,\dots,T\}$ as:
+$\hI_{i}^{+}$ consists of the indices of LLMs corresponding to the top-$K_+$ scores,
+while $\hI_{i}^{-}$ consists of the indices of LLMs corresponding to the bottom-$K_-$ scores with  $s_{i}^{(t)} < 0.5$.
+Note that $K_+$ can be larger than $1$ ($K_+=3$ in our experiments) as there can be multiple LLMs that are suitable for a query in practice.
+We expect the router to pull the query embedding $\hE(\vx_i; \vw)$ closer to the positive LLMs' embeddings $\{\vk_{t_+}: t_+\in \hI_{i}^{+}\}$
+% embeddings of its positive LLMs $\hI_{i}^{+}$ 
+while pushing apart from the negative LLMs' embeddings $\{\vk_{t_-}: t_-\in \hI_{i}^{-}\}$.
+% embeddings of its negative LLMs $\hI_{i}^{-}$.
+To this end, we propose the sample-LLM contrastive loss as
+\begin{align}
+\label{eqa:sample-LLM-loss}
+\hL_{\text{sample-LLM}}(\vx_i, y_i; \vtheta) =  \sum_{t_{+} \in \hI_{i}^+}  - \log \frac{ e^{\text{sim}(\hE(\vx_{i}; \vw), \vk_{t_{+}})} }{e^{\text{sim}(\hE(\vx_{i}; \vw), \vk_{t_{+}})}  + \sum_{t_- \in \hI_i^-} e^{\text{sim}(\hE(\vx_{i}; \vw), \vk_{t_-})} }.
+\end{align}
+
+\begin{algorithm}[t]
+\caption{Query-Based \textbf{Router} by \textbf{D}ual \textbf{C}ontrastive Learning (\textbf{RouterDC})}\label{alg:training}
+\begin{algorithmic}[1]
+\renewcommand{\algorithmicrequire}{\textbf{Input:}} 
+\renewcommand{\algorithmicensure}{\textbf{Output:}}
+\Require training set $\hD_{\text{train}}$, LLMs $\{\hM_t: t=1,\dots, T\}$, $\#$positive LLMs $K_+$, $\#$negative LLMs $K_-$, $\#$out-group queries $H$, $\#$clusters $N$, hyper-parameter $\lambda$, mini-batch size $b$, and learning rate $\eta$; learnable parameters $\vtheta$: encoder $\hE(\cdot; \vw)$ and LLM embeddings $\{\vk_t: t=1,\dots, T\}$;
+\Statex
+% \vskip 0.08in
+\Statex \textit{training:}
+\State score LLMs for each sample $(\vx_i, y_i) \in \hD_{\text{train}}$ and obtain $\{s_{i}^{(t)}: t=1, \dots, T\}$;
+\State cluster training queries $\{\vx_i:i=1,\dots, n\}$ into $N$ groups;
+\Repeat
+\State sample a mini-batch of data $\hB$ from $\hD_{\text{train}}$;
+\For{$(\vx_i, y_i) \in \hB$}
+\State obtain positive LLMs index set $\hI_{i}^{+}$ and negative LLMs index set $\hI_{i}^{-}$;
+\State compute the sample-LLM contrastive loss $\hL_{\text{sample-LLM}}(\vx_{i}, y_i; \vtheta)$ by Eq. \eqref{eqa:sample-LLM-loss};
+\State sample an in-group query $\vx_{i}^+$ and a set of $H$ out-group queries $\hX_i^{-}$ from $\hB$;
+\State compute the sample-sample contrastive loss $\hL_{\text{sample-sample}}(\vx_{i}; \vtheta)$ by Eq. \eqref{eqa:sample-sample-loss};
+\EndFor
+\State $\hL(\hB; \vtheta) = \sum_{(\vx_i, y_i) \in \hB} \hL_{\text{sample-LLM}}(\vx_i, y_i; \vtheta) + \lambda \  \hL_{\text{sample-sample}}(\vx_i; \vtheta)$;
+\State $\vtheta \gets \vtheta - \eta \nabla_\vtheta \hL(\hB; \vtheta)$;
+\Until{converged.}
+\Statex 
+% \vskip 0.08in
+\Statex \textit{inference:}
+\State sample a testing query $\vx'$;
+\State $t' = \argmax_{t \in \{1, \dots, T\} } \text{sim}(\hE(\vx'; \vw), \vk_t)$;
+\State $\hat{\vy}' = \hM_{t'}(\vx')$.
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Sample-Sample Contrastive Loss}
+\label{sec:ss_contrastive_training}
+
+We empirically find that training the router by minimizing the sample-LLM contrastive loss alone is not stable (refer to Figure \ref{fig:gsm8k_compare} in Section \ref{sec:analysis}). 
+The reason is that some similar queries can have dissimilar embeddings and may be routed to different LLMs.
+To improve the robustness of the router, 
+we introduce a sample-sample contrastive loss to encourage the encoder to generate similar embeddings for similar queries.
+
+First, we cluster queries into multiple groups by unsupervised clustering.
+Specifically, we extract the embeddings of all training queries using a pre-trained encoder (i.e., mDeBERTaV3-base~\cite{he2021debertav3}) and transform them into low-dimensional vectors by the t-SNE algorithm \citep{van2008visualizing}.
+Then the $k$-means clustering algorithm \citep{macqueen1967some} is used to cluster these low-dimensional vectors into $N$ groups $\{\hK_1, \dots, \hK_N\}$.
+
+Next, we construct a sample-sample contrastive loss to encourage samples in the same group to have similar embeddings.
+Specifically, for a query $\vx_i \in \hK_j$, 
+we randomly select an in-group query $\vx_i^{+} \in \hK_j$ and an out-group set $\hX_i^{-} \subset \{ \cup_{j'\neq j} \hK_{j'} \}$ of $H$ queries from the training mini-batch at each iteration.
+Similar to the sample-LLM contrastive loss,
+we propose a sample-sample contrastive loss to pull the embedding of $\vx_i$ closer to the embedding of $\vx_i^+$ while pushing it away from the embedding of queries in $\hX_i^{-}$.
+Formally, the sample-sample contrastive loss is formulated as
+\begin{align}
+\label{eqa:sample-sample-loss}
+\hL_{\text{sample-sample}}(\vx_i; \vtheta) =  - \log \frac{ e^{\text{sim}(\hE(\vx_{i}; \vw), \hE( \vx_{i}^+; \vw))} }{e^{\text{sim}(\hE(\vx_{i}; \vw), \hE(\vx_{i}^+; \vw))}  + \sum_{\vx_i^- \in \hX_i^-} e^{\text{sim}(\hE(\vx_{i}; \vw), \hE(\vx_{i}^-; \vw))} }.
+\end{align}
+
+\subsection{Training and Inference}
+
+\textbf{Training.}
+We learn a router $R(\vx; \vtheta)$ by minimizing the final objective consisting of sample-LLM and sample-sample contrastive losses, i.e.,
+\begin{align}
+\hL(\hD_{\text{train}}; \vtheta) 
+= \sum_{(\vx_i, y_i)\in \hD_{\text{train}}}\hL_{\text{sample-LLM}} (\vx_i, y_i; \vtheta) + \lambda \ \hL_{\text{sample-sample}}(\vx_i; \vtheta), \label{eq:total-loss}
+\end{align}
+where $\lambda > 0$ is a hyper-parameter. In our experiments, $\lambda$ is set to 1.
+
+RouterDC contains less than $100\text{M}$ parameters (that is, the encoder model $\hE(\vx; \vw)$ is small and the number of parameters of LLM embeddings $\{\vk_1, \dots, \vk_T\}$ are negligible), thus it is parameter-efficient. 
+Moreover, training the router is computationally efficient as
+it does not require backpropagating the gradients through the LLMs. 
+
+\textbf{Inference.}
+During inference,
+for each testing query $\vx'$,
+we compute $R(\vx'; \vtheta)$
+and select the LLM with the largest probability, i.e., $t' = \argmax_{t \in \{1, \dots, T\} } \text{sim}(\hE(\vx'; \vw), \vk_t)$. 
+Then we generate the prediction as $\hat{\vy}' = \hM_{t'}(\vx')$.
+
+Compared with existing LLM assembling methods like voting~\cite{li2024agents} and cascade~\citep{chen2023frugalgpt}, which require calling LLMs multiple times for a query, 
+RouterDC is much more efficient as it only needs to call the selected LLM once. 
+
+
+\section{Experiments} \label{sec:expt}
+\subsection{Experimental Setup}
+\label{sec:exp_setup}
+
+\textbf{Candidate LLMs.}
+We choose seven open-source LLMs from HuggingFace\footnote{\url{https://huggingface.co/}}:
+\begin{enumerate*}[(i), series = tobecont, itemjoin = \quad]
+\item \textit{Mistral-7B}~\citep{jiang2023mistral} is a general LLM released by the Mistral-AI team;
+\item \textit{MetaMath-Mistral-7B}~\citep{yu2023metamath} is fine-tuned on the MetaMathQA dataset~\citep{yu2023metamath};
+\item \textit{zephyr-7b-beta}~\citep{tunstall2023zephyr} is an aligned version of Mistral-7B using direct preference optimization~\cite{rafailov2024direct} on a mix of publicly available, synthetic datasets;
+\item \textit{Chinese-Mistral-7B}~\citep{Chinese-Mistral} expands the vocabulary and incrementally pre-trains Mistral-7B on Chinese corpus;
+% to advance its Chinese ability;
+\item \textit{dolphin-2.6-mistral-7b}~\citep{dolphin-2.6-mistral-7b} is fine-tuned from Mistral-7B and released by Cognitive Computations;
+\item 
+\textit{Llama-3-8B}~\citep{dubey2024llama} is a general LLM developed by the Meta company;
+\item \textit{dolphin-2.9-llama3-8b}~\citep{dolphin-2.9-llama3-8b} is fine-tuned from Llama-3-8B and released by Cognitive Computations. 
+\end{enumerate*}
+The first five LLMs are Mistral-based, while the last two LLMs are Llama-3-based.
+
+\textbf{Datasets.} 
+We evaluate in various tasks: 
+\begin{enumerate*}[(i), series = tobecont, itemjoin = \quad]
+\item 
+MMLU~\citep{hendrycks2020measuring} is a general benchmark that covers 57 subjects;
+\item GSM8K~\citep{cobbe2021training} is a mathematical benchmark with diverse grade school questions;
+\item CMMLU~\citep{li2023cmmlu} is a comprehensive Chinese benchmark that covers 67 subjects ranging from basic to advanced professional levels;
+\item ARC-C~\citep{clark2018think} is a reasoning benchmark containing different grade-school level questions;
+and \item HumanEval~\citep{chen2021evaluating} is a code completion benchmark consisting of programming problems assessing language comprehension, algorithms, and simple mathematics.
+\end{enumerate*}
+For GSM8K, we use its default training and testing split. 
+As the rest tasks do not have a default split, we randomly split the dataset into training (70\%) and testing (30\%) sets. 
+All the training sets are unioned together to form the total training set $\hD_{\text{train}}$ for learning the router.
+The learned router is then evaluated on the testing set of \textit{in-distribution} tasks.
+
+We also evaluate the trained router on three \textit{out-of-distribution} (OOD) tasks:
+\begin{enumerate*}[(i), series = tobecont, itemjoin = \quad]
+\item PreAlgebra~\citep{hendrycks2021measuring}, which consists of basic university-level algebra problems;
+\item MBPP~\citep{austin2021program}, which is a code benchmark that consists of 1,000 crowd-sourced Python programming problems;
+and \item C-EVAL~\citep{huang2023ceval}, which is a comprehensive Chinese evaluation benchmark spanning 52 diverse disciplines and four difficulty levels.
+\end{enumerate*}
+
+\textbf{Baselines.}
+We compare RouterDC with the following baselines: 
+\begin{enumerate*}[(i), series = tobecont, itemjoin = \quad]
+\item CosineClassifier, which treats the routing problem as a multi-class classification (the top-1 LLM is the label) and trains a cosine classifier on outputs of the encoder. CosineClassifier is equivalent to RouterDC with $K_+=1$, $K_-=T-1$, and $\lambda=0$; 
+\item Voting~\citep{li2024agents}, which feeds the query to all LLMs and chooses the final prediction by majority voting;
+\item ZOOTER~\cite{lu2023routing}, which trains a router by supervised learning using rewards obtained by the scoring method in Section~\ref{sec:scoring};
+\item 
+LoraRetriever~\cite{zhao2024loraretriever} 
+designs a routing strategy based on task identities, which are unavailable in practice and we replace them with the cluster indices obtained by the clustering method in Section~\ref{sec:ss_contrastive_training}.
+\end{enumerate*}
+
+\textbf{Implementation Details.}
+By following~\cite{chen2024self}, we use the Language Model Evaluation Harness package~\cite{eval-harness} for evaluation. 
+For open-ended generation questions, we query LLMs $M=10$ times by employing beam sampling with a temperature of $0.2$ to calculate the score. 
+For the router, we adopt mDeBERTaV3-base~\cite{he2021deberta} as the encoder $\hE(\vx; \vw)$, which is a small language model containing only 86M parameters. 
+The dimension of each LLM embedding is set to $768$.
+The hyper-parameters $K_+, K_-, H$, and $\lambda$ are set to $3, 3, 3$, and $1$, respectively.  
+The number of clusters $N$ is set to $5$.
+The router is trained for $1000$ steps using the AdamW~\cite{loshchilov2018decoupled} optimizer with a learning rate of $5\times 10^{-5}$, a weight decay of $0.01$, and a mini-batch size of $64$. All experiments are run on NVIDIA A100 80GB GPUs.
+
+\begin{table}[!t]
+\centering
+\vskip -.15in
+\caption{Testing accuracy ($\%$) on in-distribution tasks. ``Time'' denotes the total inference time in minutes.  The best is in \textbf{bold} and the second-best is \underline{underlined}.}
+\label{tbl:main}
+\resizebox{1\columnwidth}{!}{
+\begin{NiceTabular}{clcccccc|c}
+\toprule 
+&& MMLU & GSM8K & CMMLU & ARC-C & HumanEval & Avg & Time (m) \\
+\midrule
+\multirow{7}{*}{\rotatebox{90}{\textit{\small Candidate LLMs}}} & Mistral-7B~\cite{jiang2023mistral} & 62.14 &	36.71 &	43.83 &	49.43 &	28.98 &	44.22 & 6.94 \\
+& MetaMath-Mistral-7B~\cite{yu2023metamath} & 59.86 &	69.63 &	43.83 &	48.30 &	29.80 &	50.28  & 7.23  \\
+& zephyr-7b-beta~\cite{tunstall2023zephyr} & 59.81 &	33.00 &	42.82 & \underline{57.95} &	22.04 &	43.13 & 6.73 \\
+& Chinese-Mistral-7B~\cite{Chinese-Mistral} & 57.42 &	41.03 &	\underline{49.67} &	43.47 &	21.43 &	42.60 & 7.11 \\
+& dolphin-2.6-mistral-7b~\cite{dolphin-2.6-mistral-7b} & 60.53 &	52.38 &	43.71 &	52.56 &	45.10 &	50.86 & 6.91 \\
+& Meta-Llama-3-8B~\cite{dubey2024llama} & \textbf{64.59} &	47.76 &	\textbf{51.77} &	49.43 &	26.73 &	48.06 & 6.33 \\
+& dolphin-2.9-llama3-8b~\cite{dolphin-2.9-llama3-8b} & 59.46 &	\underline{69.81} &	44.72 &	49.43 &	\underline{49.39} &	54.56 & 5.33 \\
+\midrule
+& Voting~\citep{li2024agents} & 63.30 & 67.39 & 47.48 & 50.85 & 42.85 & 54.37 & 46.59 \\ 
+\midrule
+% \multirow{5}{*}{\rotatebox{90}{\textit{\small Routing}}} & RandomSelect & 60.28 & 49.48 & 45.15 & 48.30 & 31.63 & 46.97 & 6.66 \\
+\multirow{4}{*}{\rotatebox{90}{\textit{\small Routing}}}& CosineClassifier & 59.72 & 69.03 & 45.47 & 50.57 & 46.33 & 54.22 & 8.30 \\
+& ZOOTER~\citep{lu2023routing} & 60.48 & 66.69 & 45.27 & 53.13 & 44.29 & 53.97 & 8.01 \\
+& LoraRetriever~(clustering)~\citep{zhao2024loraretriever} & \underline{63.33} & 66.63 & \textbf{51.77} & 57.10 & 40.00 & \underline{55.77} & 7.86 \\
+% \rowcolor{Gray}
+& \cellcolor{Gray}RouterDC & \cellcolor{Gray}61.07 & \cellcolor{Gray}\textbf{70.32} & \cellcolor{Gray}\textbf{51.77} & \cellcolor{Gray}\textbf{58.52} & \cellcolor{Gray}\textbf{51.02} & \cellcolor{Gray}\textbf{58.54} & \cellcolor{Gray}7.97 \\
+\bottomrule
+\end{NiceTabular}
+}
+\vskip -.1in
+\end{table}
+
+\begin{table}[!t]
+% \vskip -.15in
+\centering
+\caption{Testing accuracy ($\%$) on out-of-distribution tasks. ``Time'' denotes the total inference time in minutes. The best is in \textbf{bold} and the second-best is \underline{underlined}.}
+\label{table:out-of-distribution}
+\resizebox{0.9\columnwidth}{!}{
+\begin{NiceTabular}{clcccc|c}
+\toprule 
+&& PreAlgebra & MBPP & C-EVAL & Avg & Time (m) \\
+\midrule
+\multirow{7}{*}{\rotatebox{90}{\textit{\small Candidate LLMs}}} & Mistral-7B~\cite{jiang2023mistral}  &	24.80 &	37.90 &	46.43 &	36.38 & 4.31 \\
+& MetaMath-Mistral-7B~\cite{yu2023metamath} &	\underline{39.15} &	37.74 &	45.17 &	40.69 & 4.13 \\
+& zephyr-7b-beta~\cite{tunstall2023zephyr} &	20.78 &	31.14 &	44.87 &	32.26 & 4.30 \\
+& Chinese-Mistral-7B~\cite{Chinese-Mistral} &	18.48 &	29.64 &	48.44 &	32.19 & 4.40 \\
+& dolphin-2.6-mistral-7b~\cite{dolphin-2.6-mistral-7b} &	29.28 &	44.86 &	45.10 &	39.75 & 3.20 \\
+& Meta-Llama-3-8B~\cite{dubey2024llama} &	27.67 &	43.02 &	\textbf{52.01} &	40.90 & 3.95 \\
+& dolphin-2.9-llama3-8b~\cite{dolphin-2.9-llama3-8b}  &	\textbf{39.72} &	\textbf{47.34} &	44.80 &	\underline{43.95} & 3.15 \\
+\midrule
+& Voting~\citep{li2024agents} & 39.03 & 41.60 & 48.50 & 43.04 & 27.43 \\
+\midrule
+\multirow{4}{*}{\rotatebox{90}{\textit{\small Routing}}} & CosineClassifier & 36.97 & 38.48 & 47.77 & 41.07 & 4.43  \\
+& ZOOTER~\citep{lu2023routing} & 34.44 & 41.10 & 44.95 & 40.16 & 4.28 \\
+& LoraRetriever (clustering)~\citep{zhao2024loraretriever} &  35.36 & 43.12 & \textbf{52.01} & 43.50 & 4.22 \\
+% \rowcolor{Gray}
+& \cellcolor{Gray}RouterDC & \cellcolor{Gray}38.81 & \cellcolor{Gray}\underline{46.80} & \cellcolor{Gray}\underline{51.93} & \cellcolor{Gray}\textbf{45.85} & \cellcolor{Gray}4.24 \\
+\bottomrule
+\end{NiceTabular}
+}
+\vskip -.2in
+\end{table}
+
+\subsection{Main Results} \label{sec:expt-results}
+\textbf{In-Distribution Results.}
+Table~\ref{tbl:main} shows the testing accuracy on five in-distribution tasks.
+As can be seen, RouterDC achieves the highest average accuracy, surpassing the best individual LLM (i.e., dolphin-2.9-llama3-8b) by a large margin of $3.98\%$.
+RouterDC achieves accuracy improvements over the top-performing individual model on three tasks, with an increase of $+0.51\%$ for GSM8K, $+0.57\%$ for ARC-C, and $+1.63\%$ for HumanEval.
+Compared with ZOOTER and CosineClassifier, RouterDC consistently performs better on all the tasks, demonstrating that the proposed dual contrastive losses can train a more effective router.
+Furthermore, RouterDC achieves an average accuracy improvement of $+2.77\% $ over LoraRetriever, validating the usefulness of the sample-LLM contrastive loss.
+Additionally, RouterDC, with only $28.3$ minutes for training, outperforms Voting on four of five tasks
+and is about $6\times$ faster in inference.
+
+
+
+\textbf{Out-of-Distribution Results.}
+Table \ref{table:out-of-distribution} shows the testing accuracy on three OOD tasks.
+As can be seen, the proposed RouterDC again achieves the highest accuracy on average, exceeding the best-performing individual LLM (i.e., \textit{dolphin-2.9-llama3-8b}) by a large margin of $1.9\%$.
+For each task, RouterDC has roughly comparable performance with the best-performing individual LLM, e.g., 38.81 vs. 39.72 on PreAlgebra, 46.80 vs. 47.34 on MBPP, and 51.93 vs. 52.01 on C-EVAL, which
+demonstrates that RouterDC can select suitable LLMs for queries from OOD tasks.
+Among all routing methods, only our RouterDC can surpass \textit{dolphin-2.9-llama3-8b}, confirming that RouterDC has a better generalization ability.
+Compared with Voting, RouterDC performs better on all tasks except PreAlgebra, on which they are comparable.
+
+
+\vspace{-0.1in}
+\subsection{Sensitivity Analysis} \label{sec:sensitivity-analysis}
+
+\textbf{Effects of $\lambda$.} We conduct an experiment to study the effect of $\lambda$ in Eq. \eqref{eq:total-loss} w.r.t. the testing accuracy.
+According to Figure~\ref{fig:lambda} (the detailed results are in Table~\ref{tbl:ablation_sample_sample_loss} of Appendix~\ref{app:add_result}), 
+we can see that using two contrastive losses together (i.e., $\lambda=1$) achieves better overall performance than using the sample-LLM contrastive loss alone (i.e., $\lambda=0$). Moreover, the overall performance of RouterDC is insensitive to a wide range of $\lambda \in [0.5, 5]$, making it easy to choose the value of $\lambda$ in practice. 
+
+\begin{figure}[!t]
+% \vskip -.2in
+\begin{minipage}[b]{0.27\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{table4.pdf}
+\vspace{-.3in}
+\caption{Effects of $\lambda$.}
+\label{fig:lambda}
+\end{minipage}  \hfill
+\begin{minipage}[b]{0.43\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{table5.pdf}
+\vspace{-.3in}
+\caption{Effects of \#clusters $N$.}
+\label{fig:cluster_number}
+\end{minipage} \hfill
+\begin{minipage}[b]{0.27\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{table7.pdf}
+\vspace{-.3in}
+\caption{Effects of $H$.}
+\label{fig:H}
+\end{minipage} 
+\vskip -.2in
+\end{figure}
+
+\textbf{Effects of \#clusters $N$.}
+We conduct an experiment to study the effect of the number of clusters (i.e., $N$) used in the sample-sample contrastive loss w.r.t. the testing accuracy.
+According to Figure~\ref{fig:cluster_number}, we can find that RouterDC is insensitive to a wide range of $N\in [4, 9]$. 
+Moreover, increasing $N$ leads to higher average accuracy when $N$ is small ($\leq4$), but the accuracy saturates quickly. 
+
+\textbf{Effects of \#out-group queries $H$.}
+Figure~\ref{fig:H} shows the testing accuracy with different $H$'s.
+% on five in-distribution tasks.
+When $H=0$, $\hL_{\text{sample-sample}}$ is a constant, which means using $\hL_{\text{sample-LLM}}$ alone and is not the best configuration.
+Moreover, the values of $H\geq 1$ play a negligible influence on the average performance of RouterDC.
+
+
+\textbf{Effects of $K_+$ and $K_-$.}
+To investigate the sensitivity of $K_+$ and $K_-$, we conduct an experiment using the setting in Section~\ref{sec:exp_setup}.
+Figure~\ref{fig:K} shows the average testing accuracy w.r.t. $K_+$ and $K_-$ within the in-distribution setting.
+As can be seen, for all the configurations,  RouterDC outperforms the best individual LLM (i.e., $54.56\%$ for \textit{dolphin-2.9-llama3-8b} in Table~\ref{tbl:main}).
+Note that among all the configurations, RouterDC (with $K_+=1$ and $K_-=6$) performs worse, showing that selecting only the top-$1$ LLM as positive and other LLMs as negative is inappropriate for learning the router.
+
+
+
+\begin{figure}[!b]
+\vskip -.38in
+\begin{minipage}{0.23\linewidth}
+\centering
+\vspace{.2in}
+\includegraphics[width=0.99\linewidth]{table6_id.pdf}
+\vspace{-.3in}
+\caption{Average testing accuracy w.r.t. $K_+$ and $K_-$ on five in-distribution tasks.
+Lighter color indicates
+higher accuracy.
+}
+\label{fig:K}
+\end{minipage} \quad 
+ \begin{minipage}{0.33\linewidth}
+\centering
+\vspace{-1em}
+\includegraphics[width=0.99\linewidth]{sample_distribution_v2.pdf}
+\vspace{-.3in}
+\caption{Distribution of testing queries over LLMs. 
+Lighter color indicates
+higher percentage.}
+\label{fig:sample_distribution}
+\end{minipage} \quad 
+\begin{minipage}{0.33\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{LLM_sample_embedding_similarity_v2.pdf}
+\vspace{-.3in}
+\caption{Average cosine similarity between LLMs and query embeddings.
+ Lighter color indicates
+higher similarity.}   \label{fig:sample_embedding_similarity}
+\end{minipage} 
+\vskip -.2in
+\end{figure}
+
+\vspace{-0.1in}
+\subsection{Analysis} \label{sec:analysis}
+\vspace{-0.05in}
+\textbf{Does RouterDC select the suitable LLM for each query?}
+To answer this question, we analyze the assignment of testing queries to LLMs in each task.
+Figure~\ref{fig:sample_distribution} shows the distribution, which has a clear structure on both in-distribution and out-distribution tasks.
+For example, 
+most GSM8K and PreAlgebra queries are assigned to MetaMath-Mistral-7B and dolphin-2.9-llama3-8b, which have strong mathematical ability (Tables \ref{tbl:main} and \ref{table:out-of-distribution}).
+To further investigate the routing rule of RouterDC, we compute the average cosine similarity between LLMs and the query embeddings for each task.
+As shown in Figure~\ref{fig:sample_embedding_similarity}, 
+the similarity matrix is roughly aligned with the assignment matrix in Figure~\ref{fig:sample_distribution}. For example, embeddings of GSM8K and PreAlgrebra queries are more similar to MetaMath-Mistral-7B and dolphin-2.9-llama3-8b than to other LLMs.
+
+\begin{figure}[!t]
+% \vskip -.2in
+\begin{minipage}{0.3\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{tsne_ground_truth.pdf}
+\vspace{-.25in}
+\caption{Visualization of embeddings of training queries.}
+\label{fig:tsne-gt}
+\end{minipage} \hfill
+\begin{minipage}{0.3\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{Acc_curve.pdf}
+\vspace{-.25in}
+\caption{Training and testing accuracy curves of RouterDC on GSM8K.}
+\label{fig:gsm8k_compare}
+\end{minipage}  \hfill
+\begin{minipage}{0.3\linewidth}
+\centering
+\includegraphics[width=0.99\linewidth]{table8.pdf}
+\vspace{-.25in}
+\caption{Testing accuracy with different numbers of LLMs.}
+\label{fig:LLM_number}
+\end{minipage} 
+\vskip -.23in
+\end{figure}
+
+\textbf{Visualization of Training Queries.}
+Figure~\ref{fig:tsne-gt} shows the t-SNE visualization~\cite{van2008visualizing} of the embeddings of training queries using a pre-trained encoder mDeBERTaV3-base~\cite{he2021debertav3}.
+As shown, except for HumanEval, all tasks have a clear clustering structure, confirming that using unsupervised clustering in Section~\ref{sec:ss_contrastive_training} is reasonable.
+
+\textbf{Effectiveness of $\hL_{\text{sample-sample}}$.}
+We conduct experiments to study the effectiveness of $\hL_{\text{sample-sample}}$ (Eq.~\eqref{eqa:sample-sample-loss}). 
+Figure~\ref{fig:gsm8k_compare} shows the training and testing accuracy curves of RouterDC (w/ or w/o $\hL_{\text{sample-sample}}$) on GSM8K.
+As can be seen, the training curve of RouterDC (w/o $\hL_{\text{sample-sample}}$) exhibits considerable oscillation, whereas that of RouterDC is much more stable. 
+Figure \ref{fig:wo_sample_sample_loss} in Appendix~\ref{sec:analysis_result} shows t-SNE visualization of training query embeddings extracted by the trained encoder of RouterDC (w/o $\hL_{\text{sample-sample}}$). As can be seen, query embeddings belonging to different tasks are roughly mixed together. 
+Example 2 in Appendix~\ref{sec:analysis_result} provides two similar GSM8K queries, which both require basic calculation of shopping costs. Their embeddings have very low similarity (only 
+$-0.4589$) when the router is trained by $L_{\text{sample-LLM}}$ alone. 
+After integrating $L_{\text{sample-sample}}$, training query embeddings have a clear cluster structure (Figure \ref{fig:w_sample_sample_loss}) with the similarity between these two example queries increases to $0.9982$. 
+Furthermore, RouterDC achieves higher testing accuracy than its counterpart, verifying the effectiveness of $\hL_{\text{sample-sample}}$.
+
+\textbf{Routing to Different Numbers of LLMs.}
+We evaluate the performance of RouterDC when the number of LLMs increases.
+Figure~\ref{fig:LLM_number} shows the testing accuracy on five in-distribution tasks.
+As can be seen, adding LLMs consistently enhances the average accuracy. 
+Table~\ref{tbl:llms_number} in Appendix~\ref{app:add_result} shows the detailed results and configurations.
+
+\textbf{Robustness to LLM Losses during Inference.}
+In a production environment, the loss of model servers is sometimes unavoidable due to various reasons such as network problems, thus placing crucial requirements on the robustness of the router.
+We conduct an experiment to validate the robustness of RouterDC by removing an LLM during inference.
+Table~\ref{tbl:LLM_loss} shows the testing accuracy on five in-distribution tasks. 
+We can see that RouterDC reliably withstands the loss of any single LLM.
+The robustness is attributed to the fact that multiple LLMs (with top scores) are chosen as positive labels in the sample-LLM contrastive loss,
+and they can be regarded as each other's backup.
+
+
+\begin{table}[!h]
+\centering
+\vskip -.15in
+\caption{Robustness of RouterDC to LLM losses during inference.}
+\label{tbl:LLM_loss}
+\resizebox{.98\columnwidth}{!}{
+\begin{tabular}{lcccccc}
+    \toprule 
+ & MMLU & GSM8K & CMMLU & ARC-C & HumanEval & Avg   \\
+    \midrule \rowcolor{Gray}
+All & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & 58.54 \\
+\midrule
+w/o Mistral-7B & 62.26 & 70.32 & 51.77 & 58.52 & 50.41 & 58.66 \\
+w/o MetaMath-Mistral-7B & 60.93 & 69.81 & 51.77 & 57.67 & 51.02 & 58.24 \\
+w/o zephyr-7b-beta & 61.19 & 70.32 & 51.77 & 53.13 & 51.02 & 57.49 \\
+w/o Chinese-Mistral-7B & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & 58.54 \\
+w/o dolphin-2.6-mistral-7b & 60.95 & 70.32 & 51.77 & 58.52 & 51.02 & 58.52 \\
+w/o meta-llama/Meta-Llama-3-8B & 60.95 & 70.32 & 46.30 & 58.52 & 51.02 & 57.42 \\
+w/o dolphin-2.9-llama3-8b & 61.36 & 69.41 & 51.74 & 57.95 & 46.53 & 57.40 \\
+\bottomrule
+\end{tabular}
+}
+\vskip -.15in
+\end{table}
+
+
+
+\section{Conclusions}
+In this paper, we study the problem of training a router to assemble LLMs.
+We propose RouterDC to learn a query-based router using two novel contrastive losses (i.e., the sample-LLM and sample-sample contrastive losses).
+Experimental results show that RouterDC effectively assembles LLMs and outperforms individual top-performing LLMs as well as existing routing methods on both in-distribution and out-distribution tasks.
+As the proposed two contrastive losses are general, we consider applying them to other routing problems in future work.
+
+\section*{Acknowledgements}
+
+This work is supported by NSFC key grant under grant no. 62136005, NSFC general grant under grant no. 62076118, Shenzhen fundamental research program JCYJ20210324105000003, and the Research Grants Council of the Hong Kong Special Administrative Region (Grants C7004-22G-1 and
+16202523).
+
+{
+\small
+\bibliography{reference}
+\bibliographystyle{abbrvnat}
+}
+
+
+
+\newpage
+\appendix
+\section{Full Results of Figures \ref{fig:lambda}, \ref{fig:cluster_number}, \ref{fig:H}, and \ref{fig:LLM_number}}
+\label{app:add_result}
+
+Table~\ref{tbl:ablation_sample_sample_loss} is the full results of Figure \ref{fig:lambda} (i.e., the testing accuracy with different $\lambda$'s). As can be seen, RouterDC is insensitive to a wide range of $\lambda \in [0.5, 5]$.
+
+\begin{table}[!h]
+% \vskip -.15in
+\centering
+\caption{Testing accuracy ($\%$) with different $\lambda$'s.}
+\label{tbl:ablation_sample_sample_loss}
+\begin{tabular}{lcccccc}
+    \toprule 
+$\lambda$ & MMLU & GSM8K & CMMLU & ARC-C & HumanEval & {Avg}   \\
+    \midrule
+0 &  63.21 & 68.87 & 49.27 & 49.43 & 51.84 & 56.52 \\
+0.1 & 61.14 & 70.00 & 47.28 & 49.43 & 54.49 & 56.47 \\
+0.2 & 60.41 & 69.20 & 47.14 & 54.83 & 52.45 & 56.81 \\
+0.5 & 62.33 & 71.16 & 50.88 & 53.69 & 52.04 & 58.02 \\ \rowcolor{Gray}
+1 & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & 58.54 \\
+2 & 61.07 & 70.55 & 51.77 & 57.95 & 49.18 & 58.11 \\
+5 & 61.22 & 69.91 & 51.77 & 58.24 & 52.45 & 58.72 \\
+10 & 60.48 & 70.07 & 51.74 & 58.52 & 46.53 & 57.47 \\
+\bottomrule
+\end{tabular}
+% \vskip -.1in
+\end{table}
+
+Table~\ref{tbl:ablation_N} is the full results of Figure \ref{fig:cluster_number} (i.e., the testing accuracy with different \#clusters $N$'s). We can see that RouterDC is insensitive to a wide range of $N \in [4,9]$.
+
+\begin{table}[!h]
+% \vskip -.15in
+\centering
+\caption{Testing accuracy ($\%$) with different $N$'s.}
+\label{tbl:ablation_N}
+% \resizebox{\columnwidth}{!}{
+\begin{tabular}{lcccccc}
+    \toprule 
+\#Clusters & MMLU & GSM8K & CMMLU & ARC-C & HumanEval & Avg   \\
+    \midrule
+2 & 59.58 & 69.70 & 43.88 & 48.30 & 45.92 & 53.48 \\
+3 & 59.96 & 71.98 & 48.78 & 49.72 & 53.27 & 56.74 \\
+4 & 60.43 & 70.61 & 51.19 & 59.37 & 51.22 & 58.56 \\ \rowcolor{Gray}
+5 & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & 58.54  \\
+6 & 61.67 & 70.40 & 51.10 & 56.82 & 51.42 & 58.28 \\
+7 & 61.78 & 70.05 & 51.60 & 57.10 & 55.10 & 59.13 \\
+8 & 62.02 & 70.32 & 51.28 & 55.68 & 53.06 & 58.47 \\
+9 & 62.14 & 69.63 & 51.74 & 58.24 & 52.45 & 58.84 \\
+10 & 61.90 & 70.84 & 51.74 & 58.24 & 45.31 & 57.61 \\
+15 & 60.41 & 70.14 & 51.77 & 57.95 & 47.14 & 57.48 \\
+20 & 61.55 & 70.00 & 51.77 & 58.24 & 42.04 & 56.72 \\
+25 & 61.33 & 69.63 & 51.71 & 57.67 & 42.85 & 56.64 \\
+30 & 61.62 & 69.65 & 51.74 & 57.67 & 40.61 & 56.26 \\
+\bottomrule
+\end{tabular}
+% }
+\end{table}
+
+Table~\ref{tbl:ablation_H} is the full results of Figure \ref{fig:H} (i.e., the testing accuracy with different \#out-group queries $H$'s). As we can see, RouterDC is robust across various $H$'s, except for $H=0$,
+which is equivalent to using $\hL_{\text{sample-sample}}$ alone.
+
+\begin{table}[!h]
+% \vskip -.15in
+\centering
+\caption{Testing accuracy ($\%$) with different $H$'s.}
+\label{tbl:ablation_H}
+\begin{tabular}{lcccccc}
+    \toprule 
+$H$ & MMLU & GSM8K & CMMLU & ARC-C & HumanEval & Avg   \\
+\midrule
+0 & 63.21 & 68.87 & 49.27 & 49.43 & 51.84 & 56.52 \\
+1 & 61.67 & 71.43 & 49.64 & 57.10 & 54.49 & 58.87 \\
+2 & 62.26 & 70.24 & 51.60 & 58.24 & 49.59 & 58.38 \\ \rowcolor{Gray}
+3 & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & 58.54 \\
+4 & 60.98 & 70.36 & 51.74 & 57.95 & 52.24 & 58.66 \\
+5 & 61.31 & 70.49 & 51.74 & 57.95 & 52.65 & 58.83 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+% We evaluate the performance of RouterDC when increasing the number of LLMs. 
+% The $K_+$ and $K_-$ are chosen by grid search.
+Table~\ref{tbl:llms_number} is the full results of Figure \ref{fig:LLM_number} (i.e., the testing accuracy with \#LLMs). As can be seen, adding LLMs consistency enhances the average accuracy.
+
+\begin{table}[!h]
+\centering
+\caption{Testing accuracy ($\%$) with \#LLMs.}
+\label{tbl:llms_number}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{l|c|cccccc}
+    \toprule 
+  & $\#$LLMs & MMLU & GSM8K & CMMLU & ARC-C & HumanEval & Avg   \\
+    \midrule
+Mistral-7B & 1 &  62.14 & 36.71 & 43.83 & 49.43 & 28.98 & 44.22 \\
++MetaMath-Mistral-7B & 2 & 61.07 & 69.63 & 43.83 & 48.30 & 30.62 & 50.69 \\
+\ +zephyr-7b-beta & 3 & 59.98 & 69.63 & 42.82 & 57.67 & 28.78 & 51.78 \\
+\ \ +Chinese-Mistral-7B & 4 & 60.63 & 69.42 & 49.67 & 57.67 & 28.98 & 53.27 \\
+\ \ \ +dolphin-2.6-mistral-7b & 5 & 60.65 & 69.33 & 49.67 & 57.95 & 45.10 & 56.54 \\
+\ \ \ \ +meta-llama/Meta-Llama-3-8B & 6 & 62.64 & 69.34 & 51.71 & 57.95 & 44.49 & 57.23 \\
+\rowcolor{Gray}
+\ \ \ \ \ +dolphin-2.9-llama3-8b & 7 & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & 58.54  \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+
+
+\section{Detailed Results for Section \ref{sec:analysis}}
+\label{sec:analysis_result}
+
+\begin{exmp}{}{demo}
+\textbf{Query 1:}
+Mary does her grocery shopping on Saturday. She does her shopping only at a specific store where she is allowed a credit of \$100, which must be paid in full before her next shopping trip. That week she spent the full credit limit and paid \$15 of it on Tuesday and \$23 of it on Thursday. How much credit will Mary need to pay before her next shopping trip? \\ \\
+\textbf{Query 2:}
+Betty is saving money for a new wallet which costs \$100. Betty has only half of the money she needs. Her parents decided to give her \$15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?
+\end{exmp}
+
+\begin{figure}[h]
+    \begin{minipage}{0.49\linewidth}
+    \subfigure[w/o $\mathcal{L}_\text{sample-sample}$.]{
+    \includegraphics[width=1\textwidth]{sample_distribution_wo_sample_sample_loss.pdf}
+    \label{fig:wo_sample_sample_loss}
+}
+    \end{minipage}
+    \begin{minipage}{0.49\linewidth}
+    \subfigure[w/ $\mathcal{L}_\text{sample-sample}$.]{
+    \includegraphics[width=1\textwidth]{sample_distribution_w_sample_sample_loss.pdf}
+    \label{fig:w_sample_sample_loss}
+}
+    \end{minipage}
+    \vskip -.1in
+    \caption{t-SNE visualization of training query embeddings extracted by the learned encoder. }
+\end{figure}
+
+\section{Effectiveness of \#training samples}
+To further investigate the sensitivity of the number of training samples used RouterDC, 
+we conduct an experiment to study the performance of RouterDC with different numbers of training samples per task. 
+As can be seen from Figure \ref{fig:training_samples}, the testing accuracy saturates quickly, indicating that a small number of samples is sufficient for learning the router (e.g., 100 samples per task). Moreover, with only 30 samples per task, RouterDC already outperforms the previous SOTA overall (57.21 vs 55.77), demonstrating that our RouterDC does not require a large amount of labeled data for training.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\linewidth]{rebuttal.pdf}
+    \caption{Testing accuracy with different numbers of training samples.}
+    \label{fig:training_samples}
+\end{figure}
+
+
+\section{Discussions on Availability of Task Identity}
+In Section~\ref{sec:ss_contrastive_training}, we cluster samples into $N$ groups and apply the sample-sample contrastive training to encourage similar queries with similar embeddings. 
+However, when the task identity is available in the training dataset, the samples can be naturally grouped into different tasks.
+To explore the performance of RouterDC with additional task identity, we replace the $\{\hK_1,\dots, \hK_{N}\}$ with the groups of different tasks and conduct experiments on five in-distribution tasks.
+Table~\ref{tbl:task_identity} shows the testing accuracy comparison between RouterDC and its variant. 
+As can be seen, RouterDC is comparable to RouterDC (w/ task identity), showing the effectiveness of the unsupervised clustering. 
+
+
+\begin{table}[!h]
+\centering
+\caption{Testing accuracy of RouterDC w/ or w/o task identity.}
+\label{tbl:task_identity}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lcccccc}
+    \toprule 
+ & MMLU & GSM8K & CMMLU & ARC-C & HumanEval & Avg   \\
+    \midrule
+% Best individual~\cite{dolphin-2.9-llama3-8b} & 59.46 & 69.81 &	44.72 &	49.43 &49.39 &	54.56 \\
+RouterDC & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & 58.54 \\
+RouterDC (w/ task identity) & 64.49 & 69.63 & 51.77 & 57.95 & 49.39 & 58.65 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+
+\section{Discussions on Single Task Setting}
+To validate that RouterDC is a queried-based router rather than a task-wise router, we conduct an experiment in a single task setting, i.e., we train the router on the training set of HumanEval and evaluate it on the testing set. 
+The single task setting is an edge case where all queries may contain the same task information. Hence, the router needs to learn how to route queries appropriately based on the query itself instead of some possible task information contained in the query. 
+Table \ref{tbl:single_task} reports the testing accuracy. As can be seen, RouterDC largely outperforms the best candidate LLM (i.e., dolphin-2.9-llama3-8b) and existing routing methods, demonstrating that the router can select appropriate LLMs for queries based on query characteristics. 
+
+\begin{table}[h]
+    \centering
+    \caption{Testing accuracy ($\%$) on HumanEval task. The best is in \textbf{bold}.}
+    \begin{tabular}{lc}
+        \toprule 
+         \text{Method} &   \text{HumanEval}  \\
+        \midrule
+        \text{Mistral-7B} & 28.98 \\
+        \text{MetaMath-Mistral-7B} & 29.80 \\
+        \text{zephyr-7b-beta} & 22.04 \\
+        \text{Chinese-Mistral-7B} & 21.43 \\
+        \text{dolphin-2.6-mistral-7b} & 45.10 \\
+        \text{Meta-Llama-3-8B} & 26.73 \\
+        \text{dolphin-2.9-llama3-8b} & 49.39 \\
+        \midrule
+        \text{ZOOTER} & 39.38 \\
+        \text{CosineClassifier} & 52.45 \\
+        \text{RouterDC} & \textbf{56.32} \\
+        \bottomrule
+    \end{tabular}
+    \label{tbl:single_task}
+\end{table}
+
+\section{Discussions on the Distant OOD Task}
+To further explore the generalization ability of RouterDC, we evaluate the learned router on one more OOD task: JavaScript~\cite{zheng2023codegeex}, which aims to generate JavaScript code to solve problems. Different from HumanEval, which generates Python code to solve problems, JavaScript can be viewed as a distant OOD task. Table \ref{tbl:javascript} reports the testing accuracy. 
+As can be seen, RouterDC outperforms existing routing methods by a large margin, demonstrating that our RouterDC is more effective in routing queries of the distant OOD task.
+
+\begin{table}[h]
+    \centering
+    \caption{Testing accuracy ($\%$) on JavaScript task. The best is in \textbf{bold}.}
+    \begin{tabular}{lc}
+        \toprule 
+      &   \text{JavaScript}   \\
+        \midrule
+        \text{Mistral-7B} & 29.88 \\
+        \text{MetaMath-Mistral-7B} & 31.83 \\
+        \text{zephyr-7b-beta} & 11.71 \\
+        \text{Chinese-Mistral-7B} & 17.68 \\
+        \text{dolphin-2.6-mistral-7b} & 45.00 \\
+        \text{Meta-Llama-3-8B} & 37.07 \\
+        \text{dolphin-2.9-llama3-8b} & 53.84 \\
+        \midrule
+        \text{ZOOTER} & 41.64 \\
+        \text{CosineClassifier} & 37.32 \\
+        \text{RouterDC} & \textbf{48.66} \\
+        \bottomrule
+    \end{tabular}
+    \label{tbl:javascript}
+\end{table}
+
+
+\section{Effectiveness of $L_\text{sample-sample}$ for ZOOTER}
+We conduct experiments to study whether the proposed sample-sample contrastive loss is useful for ZOOTER. Table \ref{tbl:ZOOTER_ID} and Table \ref{tbl:ZOOTER_OOD} shows the testing accuracy for the ID and OOD scenarios. 
+As can be seen, integrating $L_\text{sample-sample}$ into ZOOTER leads to improvements of $+1.52\%$ and $+0.81\%$ for ID and OOD, respectively, demonstrating that the proposed sample-sample contrastive loss is beneficial for ZOOTER. 
+
+\begin{table}[h]
+    \centering
+    \caption{Testing accuracy ($\%$) of ZOOTER w/ $\hL_\text{sample-sample}$ on in-distribution tasks.}
+    \resizebox{\columnwidth}{!}{
+    \begin{tabular}{lcccccl}
+        \toprule 
+          &   \text{MMLU} &   \text{GSM8K} &   \text{CMMLU} &   \text{ARC-C} &   \text{HumanEval} &   \text{Avg} \\
+        \midrule
+        \text{ZOOTER} & 60.48 & 66.69 & 45.27 & 53.13 & 44.29 & 53.97  \\
+        \text{ZOOTER } (w/ $\hL_\text{sample-sample}$) & 60.15 & 69.71 & 46.59 & 54.26 & 46.73 & \textbf{55.49} (+1.52) \\
+        \bottomrule
+    \end{tabular}
+    }
+    \label{tbl:ZOOTER_ID}
+\end{table}
+
+\begin{table}[h]
+    \centering
+    \caption{Testing accuracy ($\%$) of ZOOTER w/ $\hL_\text{sample-sample}$ on out-of-distribution tasks.}
+    % \resizebox{\columnwidth}{!}{
+    \begin{tabular}{lcccl}
+        \toprule
+         &   \text{Pre-Algebra} &   \text{MBPP} &   \text{C-EVAL} & \text{Avg} \\
+        \midrule
+        ZOOTER & 34.44 & 41.10 & 44.95 & 40.16  \\
+        ZOOTER  (w/ $\hL_\text{sample-sample}$)  & 36.05 & 39.84 & 47.03 & \textbf{40.97} (+0.81) \\
+        \bottomrule
+    \end{tabular}
+    % }
+    \label{tbl:ZOOTER_OOD}
+\end{table}
+
+\section{Effectiveness of punishing $s_i^{(t)}$}
+As mentioned in Section \ref{sec:scoring}, we set $s_i^{(t)}=0$ when the LLM $\hM_t$ generates a wrong option for the multiple-choice question $\vx_i$. We perform an experiment to verify the effectiveness of such a design. 
+Table~\ref{tbl:setting_s} shows the testing accuracy on five in-distribution tasks. 
+As can be seen, punishing $s_i^{(t)}$ performs better on average. 
+
+\begin{table}[!h]
+% \vskip -.2in
+\centering
+\caption{Testing accuracy (\%) of RouterDC with or without setting $s_i^{(t)}$ to $0$ for incorrect LLMs.}
+\label{tbl:setting_s}
+% \resizebox{\columnwidth}{!}{
+\begin{tabular}{lcccccc}
+\toprule 
+& MMLU & GSM8K & CMMLU & ARC-C & HumanEval & Avg   \\
+\midrule
+w/o punishing $s_i^{(t)}$ & 61.05 & 70.32 & 49.67 & 56.53 & 52.45 & 58.00 \\ \rowcolor{Gray}
+w/ punishing $s_i^{(t)}$ & 61.07 & 70.32 & 51.77 & 58.52 & 51.02 & \textbf{58.54} \\
+\bottomrule
+\end{tabular}
+% }
+% \vskip -.2in
+\end{table}
+
+\section{Disccusions on Incorporating Cost}
+As costs can also be an important metric to evaluate LLMs, we conduct experiments on two tasks (i.e., GSM8K and MBPP) of RouterBench~\cite{hu2024routerbench} to consider the LLM costs. 
+Specifically, we modify the score $s_i^{(t)}$ to $s_i^{(t)} + c_i^{(t)}$, where 
+$c_i^{(t)}$ is the cost of the query $\vx_i$ using the $t$th LLM. 
+Figure \ref{fig:routerbench} shows that RouterDC is more cost-effective than CosineClassifier and ZOOTER in both tasks.
+
+\begin{figure}[h]
+    \centering
+    \subfigure{
+    \includegraphics[width=.8\textwidth]{acc_cos_legend.pdf}} \\
+    \vskip -.15in
+    \setcounter{subfigure}{0}
+    \subfigure[GSM8K.]{
+    \includegraphics[width=.48\textwidth]{acc_cost_gsm.pdf}}
+    \subfigure[MBPP.]{
+    \includegraphics[width=.48\textwidth]{acc_cost_mbpp.pdf}}
+    \vskip -.1in
+    \caption{Testing accuracy with different costs on RouterBench.}
+    \label{fig:routerbench}
+\end{figure}
+
+
+\section{Limitations} \label{sec:limitation}
+Due to the limited computational resources, we only evaluate RouterDC with candidate LLMs that have relatively small numbers of parameters (i.e., 8B for LLaMA-based LLMs and 7B for Mistral-based LLMs). 
+However, there are many LLMs with more parameters and stronger capabilities available for public use (e.g., LLaMA-2-70B~\cite{touvron2023llama} and Mistral-8x7B~\cite{jiang2023mistral}), making it reasonable to apply the RouterDC to these more capable but expensive models.
+
+Moreover, though RouterDC is designed as a query-based router, the framework can be extended to the chat context, e.g., selecting LLMs based on the recent conversation. 
+
+We leave the investigation of such scenarios to future work.
+
+
+\end{document}
+
