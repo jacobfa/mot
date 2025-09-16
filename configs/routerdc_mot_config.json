@@ -7,6 +7,7 @@
     "meta-math/MetaMath-Mistral-7B",
     "HuggingFaceH4/zephyr-7b-beta",
     "cognitivecomputations/dolphin-2.6-mistral-7b",
+    "itpossible/Chinese-Mistral-7B-v0.1",
     "meta-llama/Meta-Llama-3-8B",
     "cognitivecomputations/dolphin-2.9-llama3-8b"
   ],
