@@ -35,12 +35,12 @@
   ],
   
   "mot_config": {
-    "num_stacks": 4,
+    "num_stacks": 8,
     "top_k": 3,
-    "shared_dim": 768,
-    "router_hidden_dim": 256,
+    "shared_dim": 2048,
+    "router_hidden_dim": 512,
     "router_temperature": 1.0,
-    "interaction_heads": 8,
+    "interaction_heads": 12,
     "dropout_rate": 0.1,
     "enable_auxiliary_loss": true
   },
