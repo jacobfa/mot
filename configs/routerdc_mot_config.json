@@ -47,7 +47,7 @@
   },
   
   "training": {
-    "num_epochs": 5,
+    "num_epochs": 50,
     "batch_size": 64,
     "accumulation_steps": 1,
     "learning_rate": 5e-5,
