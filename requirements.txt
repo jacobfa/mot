@@ -16,6 +16,9 @@ accelerate>=0.20.0  # For model parallelism and mixed precision
 sentencepiece>=0.1.99  # For certain tokenizers
 protobuf>=3.20.0  # For certain model formats
 
+# For sentence encoding
+sentence-transformers>=2.2.0  # For DeBERTa-v3 sentence encoder
+
 # Optional: For loading quantized models
 bitsandbytes>=0.39.0  # For 8-bit quantization support
 

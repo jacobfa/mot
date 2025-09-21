@@ -10,6 +10,7 @@ from typing import List, Optional, Dict, Tuple, Any
 from dataclasses import dataclass
 import math
 from transformers import AutoModel, AutoTokenizer, PreTrainedModel
+from sentence_transformers import SentenceTransformer
 
 
 @dataclass
@@ -23,6 +24,7 @@ class MoTConfig:
     enable_auxiliary_loss: bool = True  # Whether to use auxiliary expert losses
     interaction_heads: int = 8  # Number of attention heads in interaction layers
     dropout_rate: float = 0.1
+    sentence_encoder_model: str = 'microsoft/deberta-v3-large'  # Sentence encoder model
 
 
 class ExpertWrapper:
@@ -349,9 +351,44 @@ class MixtureOfThoughts(nn.Module):
         # Get expert dimensions
         expert_dims = [expert.hidden_dim for expert in self.experts]
         
-        # Initialize router
-        # Use first expert's hidden dim as input dim for simplicity
-        self.router = SparseRouter(expert_dims[0], self.num_experts, config)
+        # Initialize DeBERTa-v3 sentence encoder
+        # Using the model specified in config (defaults to DeBERTa-v3-large)
+        # For DeBERTa-v3, we need to wrap it with sentence-transformers
+        
+        if 'deberta-v3' in config.sentence_encoder_model.lower():
+            # For raw DeBERTa models, use sentence-transformers wrapper
+            # This adds pooling and normalization layers
+            from sentence_transformers import models
+            
+            # Load DeBERTa-v3 model and tokenizer
+            word_embedding_model = models.Transformer(
+                config.sentence_encoder_model,
+                max_seq_length=512
+            )
+            
+            # Add pooling layer (mean pooling over token embeddings)
+            pooling_model = models.Pooling(
+                word_embedding_model.get_word_embedding_dimension(),
+                pooling_mode_mean_tokens=True,
+                pooling_mode_cls_token=False,
+                pooling_mode_max_tokens=False
+            )
+            
+            # Create the sentence transformer model
+            self.sentence_encoder = SentenceTransformer(
+                modules=[word_embedding_model, pooling_model]
+            )
+            print(f"Initialized DeBERTa-v3 sentence encoder: {config.sentence_encoder_model}")
+        else:
+            # Use pre-trained sentence-transformers model directly
+            self.sentence_encoder = SentenceTransformer(config.sentence_encoder_model)
+            print(f"Loaded sentence encoder: {config.sentence_encoder_model}")
+        
+        # Get the output dimension of the sentence encoder (1024 for DeBERTa-v3-large based models)
+        sentence_encoder_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+        
+        # Initialize router with sentence encoder output dimension
+        self.router = SparseRouter(sentence_encoder_dim, self.num_experts, config)
         
         # Initialize interaction layers for each stack
         self.interaction_layers = nn.ModuleList([
@@ -368,13 +405,6 @@ class MixtureOfThoughts(nn.Module):
                 nn.Linear(dim, vocab_size)
                 for dim, vocab_size in zip(expert_dims, vocab_sizes)
             ])
-        
-        # Prompt encoder (simple mean pooling for now)
-        self.prompt_encoder = nn.Sequential(
-            nn.Linear(expert_dims[0], expert_dims[0]),
-            nn.ReLU(),
-            nn.Dropout(config.dropout_rate)
-        )
     
     def encode_prompt(
         self,
@@ -383,26 +413,44 @@ class MixtureOfThoughts(nn.Module):
         expert_idx: int = 0
     ) -> torch.Tensor:
         """
-        Encode input prompt to fixed-dimensional representation.
-        Uses first expert's embeddings by default.
+        Encode input prompt to fixed-dimensional representation using DeBERTa-v3.
+        
+        Args:
+            input_ids: Token IDs from tokenizer [batch_size, seq_len]
+            attention_mask: Attention mask [batch_size, seq_len]
+            expert_idx: Index of expert tokenizer to use for decoding (default: 0)
+            
+        Returns:
+            prompt_repr: Fixed-dimensional prompt representation [batch_size, encoder_dim]
         """
-        expert = self.experts[expert_idx]
+        # Get the tokenizer for decoding
+        tokenizer = self.tokenizers[expert_idx]
         
-        # Get embeddings from the expert model
-        if hasattr(expert.model, 'get_input_embeddings'):
-            embed_layer = expert.model.get_input_embeddings()
-            embeddings = embed_layer(input_ids)
+        # Convert input_ids to text
+        # Handle batch processing
+        if len(input_ids.shape) == 2:
+            # Batch of sequences
+            texts = []
+            for i in range(input_ids.shape[0]):
+                # Use attention mask to only decode valid tokens
+                valid_length = attention_mask[i].sum().item()
+                valid_ids = input_ids[i][:valid_length]
+                text = tokenizer.decode(valid_ids, skip_special_tokens=True)
+                texts.append(text)
         else:
-            raise ValueError("Expert model doesn't have get_input_embeddings method")
+            # Single sequence
+            valid_length = attention_mask.sum().item()
+            valid_ids = input_ids[:valid_length]
+            texts = [tokenizer.decode(valid_ids, skip_special_tokens=True)]
         
-        # Mean pooling with attention mask
-        mask_expanded = attention_mask.unsqueeze(-1).expand(embeddings.size()).float()
-        sum_embeddings = torch.sum(embeddings * mask_expanded, 1)
-        sum_mask = torch.clamp(mask_expanded.sum(1), min=1e-9)
-        mean_embeddings = sum_embeddings / sum_mask
-        
-        # Pass through prompt encoder
-        prompt_repr = self.prompt_encoder(mean_embeddings)
+        # Use DeBERTa-v3 sentence encoder to get embeddings
+        # The sentence_encoder handles batching internally and returns tensor on same device
+        device = input_ids.device
+        prompt_repr = self.sentence_encoder.encode(
+            texts, 
+            convert_to_tensor=True,
+            device=device.type if device.type != 'cpu' else None
+        )
         
         return prompt_repr
     

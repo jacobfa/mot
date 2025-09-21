@@ -38,11 +38,12 @@
     "num_stacks": 8,
     "top_k": 3,
     "shared_dim": 2048,
-    "router_hidden_dim": 512,
+    "router_hidden_dim": 768,
     "router_temperature": 1.0,
-    "interaction_heads": 12,
+    "interaction_heads": 8,
     "dropout_rate": 0.1,
-    "enable_auxiliary_loss": true
+    "enable_auxiliary_loss": true,
+    "sentence_encoder_model": "microsoft/deberta-v3-large"
   },
   
   "training": {
