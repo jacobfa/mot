@@ -157,12 +157,6 @@ The framework includes loaders for the following benchmark datasets:
 - **ARC-Challenge**: AI2 Reasoning Challenge
 - **HumanEval**: Code generation benchmark
 
-Additional out-of-distribution (OOD) datasets:
-- BBH (Big Bench Hard)
-- MBPP (Mostly Basic Programming Problems)
-- IFEVAL
-- MT-Bench
-
 ## Training Scripts
 
 ### Distributed Training
@@ -229,17 +223,6 @@ isort .
 flake8 .
 ```
 
-## Citation
-
-If you use this framework in your research, please cite:
-
-```bibtex
-@article{mot2024,
-  title={Mixture of Thoughts: Orchestrating Multiple LLMs with Sparse Routing},
-  year={2024}
-}
-```
-
 ## License
 
 This project is licensed under the MIT License. See LICENSE file for details.
@@ -259,16 +242,6 @@ Enable debug logging:
 import logging
 logging.basicConfig(level=logging.DEBUG)
 ```
-
-## Contributing
-
-Contributions are welcome. Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
 
 ## Contact
 
