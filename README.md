@@ -8,7 +8,7 @@ The Mixture of Thoughts framework implements a multi-expert system where differe
 
 ### Key Features
 
-- **Sparse Top-K Routing**: Dynamically selects K experts from a pool of models for each input
+- We use Sparse Top-K Routing. You can plug and play any router as you please.
 - **Stack-Based Layer Partitioning**: Divides model layers into stacks for fine-grained expert interaction
 - **Cross-Expert Attention**: Enables information flow between selected experts
 - **Distributed Training**: Supports multi-GPU training with DDP (Distributed Data Parallel)
